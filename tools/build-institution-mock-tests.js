@@ -52,7 +52,16 @@ const initials = (name) =>
     .join("")
     .toUpperCase();
 
-const SETS_PER_EXAM = 5;
+const DEFAULT_SETS = [1, 2, 3, 4, 5];
+
+/* The portal can expose a subset of the published sets. index.json may carry
+ * "portalSets"; otherwise the first five sets are shown. */
+const portalSets = (examId) => {
+  const idx = readJSON(path.join(SETS_DIR, examId, "index.json")) || {};
+  return Array.isArray(idx.portalSets) && idx.portalSets.length
+    ? idx.portalSets
+    : DEFAULT_SETS;
+};
 
 const EXAMS = [
   {
@@ -331,6 +340,13 @@ a { color: inherit; }
 }
 .set .ic svg { width: 17px; height: 17px; }
 .set .nm { display: block; font-weight: 700; font-size: 14px; line-height: 1.3; letter-spacing: -.1px; }
+.set .tier {
+  display: inline-block; margin-left: 5px; vertical-align: middle;
+  font-size: 9px; font-weight: 800; letter-spacing: .5px; text-transform: uppercase;
+  color: #b91c1c; background: #fef2f2; border: 1px solid #fecaca;
+  padding: 1px 5px; border-radius: 999px;
+}
+[data-theme="dark"] .set .tier { color: #fca5a5; background: #3f1d1d; border-color: #7f1d1d; }
 .set .sub { display: block; font-size: 11.5px; color: var(--muted); margin-top: 3px; font-variant-numeric: tabular-nums; }
 .set .sub b { color: var(--ink-soft); font-weight: 800; }
 .set .go {
@@ -1161,16 +1177,19 @@ function foot() {
 
 function pickerPage() {
   const blocks = EXAMS.map((exam) => {
+    const sets = portalSets(exam.id);
     const cards = [];
-    for (let n = 1; n <= SETS_PER_EXAM; n++) {
+    for (const n of sets) {
       const set = readJSON(path.join(SETS_DIR, exam.id, `set-${n}.json`));
       if (!set) continue;
       const b = set.blueprint || {};
       const count = (set.questions || []).length;
+      const nm = set.title || `Full Paper Set ${n}`;
+      const tier = set.tier === "advanced" ? ' <span class="tier">Hard</span>' : "";
       cards.push(`<a class="set" href="/institution/mock-test/${exam.id}/set-${n}.html">
         <span class="ic">${ICON_PAPER}</span>
         <span>
-          <span class="nm">Full Paper Set ${n}</span>
+          <span class="nm">${esc(nm)}${tier}</span>
           <span class="sub"><b>${count}</b> questions · ${b.durationMinutes || "—"} min · ${b.totalMarks || count} marks</span>
           <span class="go">Start test →</span>
         </span>
@@ -1181,7 +1200,7 @@ function pickerPage() {
     return `<section class="exam-block">
       <div class="exam-head">
         <h2>${esc(exam.title)}</h2>
-        <span class="badge">${SETS_PER_EXAM} sets</span>
+        <span class="badge">${sets.length} sets</span>
         <span class="as" lang="as">${esc(exam.titleAs)}</span>
       </div>
       <p class="exam-sub">${esc(exam.subtitle)} · <b>${bp.totalMarks || "—"}</b> marks · −0.25 per wrong answer</p>
@@ -1190,9 +1209,12 @@ function pickerPage() {
   }).join("");
 
   const totalQ = EXAMS.reduce((n, exam) => {
-    const set = readJSON(path.join(SETS_DIR, exam.id, "set-1.json"));
-    return n + ((set && set.questions) || []).length * SETS_PER_EXAM;
+    return n + portalSets(exam.id).reduce((m, sn) => {
+      const set = readJSON(path.join(SETS_DIR, exam.id, `set-${sn}.json`));
+      return m + ((set && set.questions) || []).length;
+    }, 0);
   }, 0);
+  const totalSets = EXAMS.reduce((n, exam) => n + portalSets(exam.id).length, 0);
 
   return `${head("Mock Tests — ADRE Grade III & IV | axomexam")}
   <main class="wrap">
@@ -1209,7 +1231,7 @@ function pickerPage() {
         wrong answer, as in the real paper.
       </p>
       <div class="metagrid">
-        <div class="meta"><b>${SETS_PER_EXAM * EXAMS.length}</b><span>Mock tests</span></div>
+        <div class="meta"><b>${totalSets}</b><span>Mock tests</span></div>
         <div class="meta"><b>${num(totalQ)}</b><span>Questions</span></div>
         <div class="meta"><b>${EXAMS.length}</b><span>Exam books</span></div>
         <div class="meta"><b>2</b><span>Languages</span></div>
@@ -1219,7 +1241,7 @@ function pickerPage() {
     <div class="steps-strip">
       <div class="step-item">
         <span class="step-num">1</span>
-        <span class="step-tx"><b>Pick a set</b><span>Five full papers per exam book.</span></span>
+        <span class="step-tx"><b>Pick a set</b><span>Regular and advanced full papers.</span></span>
       </div>
       <div class="step-item">
         <span class="step-num">2</span>
@@ -1318,7 +1340,7 @@ function pickerPage() {
 
 /* ---------- one playable set ---------- */
 
-function setPage(exam, n, set) {
+function setPage(exam, n, set, pos, total) {
   const b = set.blueprint || {};
   const secBySlug = sectionMap(exam.id);
   const usedSections = new Map();
@@ -1352,6 +1374,7 @@ function setPage(exam, n, set) {
   const payload = JSON.stringify({
     exam: exam.id,
     title: exam.title,
+    paperTitle: set.title || `Full Paper Set ${n}`,
     set: n,
     minutes: b.durationMinutes || 120,
     totalMarks: Number(b.totalMarks || questions.length),
@@ -1361,13 +1384,13 @@ function setPage(exam, n, set) {
     questions,
   }).replace(/</g, "\\u003c");
 
-  return `${head(`${exam.title} — Full Paper Set ${n} | axomexam`)}
+  return `${head(`${exam.title} — ${set.title || `Full Paper Set ${n}`} | axomexam`)}
   <main class="wrap">
     <div id="setup" class="setup" style="margin-top:22px">
       <div class="exam-banner">
         <div class="eb-top">
-          <span class="eb-tag">Institution mock test</span>
-          <span class="eb-set">Set ${n} of ${SETS_PER_EXAM}</span>
+          <span class="eb-tag">${set.tier === "advanced" ? "Advanced mock test" : "Institution mock test"}</span>
+          <span class="eb-set">Paper ${pos} of ${total}</span>
         </div>
         <h1>${esc(exam.title)}</h1>
         <p class="eb-sub">${esc(exam.subtitle || "")}</p>
@@ -2062,7 +2085,7 @@ function setPage(exam, n, set) {
           '<div class="ph-wm">axomexam.in</div>' +
         "</div>" +
         "<h2>" + (quit ? "Test ended — scorecard" : auto ? "Time up — scorecard" : "Scorecard") + "</h2>" +
-        '<p class="rsub">' + esc(P.title) + " · Full Paper Set " + P.set +
+        '<p class="rsub">' + esc(P.title) + " · " + esc(P.paperTitle || ("Full Paper Set " + P.set)) +
         " · " + (L === "as" ? "অসমীয়া" : "English") + "</p>" +
 
         '<div class="cand-line">' +
@@ -2166,7 +2189,9 @@ function setPage(exam, n, set) {
 function main() {
   let setsWritten = 0;
   for (const exam of EXAMS) {
-    for (let n = 1; n <= SETS_PER_EXAM; n++) {
+    const sets = portalSets(exam.id);
+    for (let i = 0; i < sets.length; i++) {
+      const n = sets[i];
       const set = readJSON(path.join(SETS_DIR, exam.id, `set-${n}.json`));
       if (!set) {
         console.warn(`[skip] missing ${exam.id}/set-${n}.json`);
@@ -2174,7 +2199,7 @@ function main() {
       }
       const dir = path.join(OUT_DIR, exam.id);
       fs.mkdirSync(dir, { recursive: true });
-      fs.writeFileSync(path.join(dir, `set-${n}.html`), setPage(exam, n, set));
+      fs.writeFileSync(path.join(dir, `set-${n}.html`), setPage(exam, n, set, i + 1, sets.length));
       setsWritten++;
     }
   }
