@@ -1,0 +1,4564 @@
+{
+  "setNumber": 11,
+  "title": "Advanced Full Paper Set 1",
+  "tier": "advanced",
+  "exam": "adre-grade-3",
+  "blueprint": {
+    "durationMinutes": 180,
+    "totalMarks": 150,
+    "marksPerQuestion": 1,
+    "negativeMarking": 0.25,
+    "sections": [
+      {
+        "id": "general-knowledge-assam-gk",
+        "questions": 40,
+        "label": {
+          "en": "Assam's General Knowledge, History, Geography & Current Affairs",
+          "as": "অসমৰ সাধাৰণ জ্ঞান, ইতিহাস, ভূগোল আৰু সাম্প্ৰতিক ঘটনা"
+        }
+      },
+      {
+        "id": "history",
+        "questions": 25,
+        "label": {
+          "en": "India's History, Polity & Science",
+          "as": "ভাৰতৰ ইতিহাস, ৰাজনীতি আৰু বিজ্ঞান"
+        }
+      },
+      {
+        "id": "social-studies",
+        "questions": 20,
+        "label": {
+          "en": "Social Studies & Reading Comprehension",
+          "as": "সমাজ বিজ্ঞান আৰু পঢ়ন বোধগম্যতা"
+        }
+      },
+      {
+        "id": "elementary-mathematics",
+        "questions": 30,
+        "label": {
+          "en": "Elementary Mathematics",
+          "as": "প্ৰাথমিক গণিত"
+        }
+      },
+      {
+        "id": "logical-reasoning",
+        "questions": 20,
+        "label": {
+          "en": "Mental Ability & Reasoning",
+          "as": "মানসিক দক্ষতা আৰু তৰ্কশক্তি"
+        }
+      },
+      {
+        "id": "general-english",
+        "questions": 15,
+        "label": {
+          "en": "General English",
+          "as": "সাধাৰণ ইংৰাজী"
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "idioms-phrases-11000",
+      "q": {
+        "en": "What does the idiom 'to let the cat out of the bag' mean?",
+        "as": "'to let the cat out of the bag' বাগধাৰাৰ অৰ্থ কি?"
+      },
+      "options": [
+        {
+          "en": "To reveal a secret",
+          "as": "গোপন কথা প্ৰকাশ কৰা"
+        },
+        {
+          "en": "To free an animal",
+          "as": "জন্তু মুকলি কৰা"
+        },
+        {
+          "en": "To create confusion",
+          "as": "বিভ্ৰান্তি সৃষ্টি কৰা"
+        },
+        {
+          "en": "To start a quarrel",
+          "as": "কলহ আৰম্ভ কৰা"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The idiom means to disclose a secret carelessly.",
+        "as": "বাগধাৰাটোৰ অৰ্থ হ'ল অসাৱধানভাৱে গোপন কথা প্ৰকাশ কৰা।"
+      }
+    },
+    {
+      "id": "error-detection-11001",
+      "q": {
+        "en": "Find the error: 'The news are very disturbing.'",
+        "as": "ত্ৰুটি বিচাৰা: 'The news are very disturbing.'"
+      },
+      "options": [
+        {
+          "en": "very should be much",
+          "as": "very ৰ সলনি much হ'ব"
+        },
+        {
+          "en": "are should be is",
+          "as": "are ৰ সলনি is হ'ব"
+        },
+        {
+          "en": "news should be new",
+          "as": "news ৰ সলনি new হ'ব"
+        },
+        {
+          "en": "No error",
+          "as": "কোনো ত্ৰুটি নাই"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "'News' is an uncountable noun and takes a singular verb, so 'is' is correct.",
+        "as": "'News' অগণনীয় বিশেষ্য আৰু একবচন ক্ৰিয়া লয়, গতিকে 'is' শুদ্ধ।"
+      }
+    },
+    {
+      "id": "geometry-11002",
+      "q": {
+        "en": "The angles of a cyclic quadrilateral are in the ratio 3:5:7:5. Find the largest angle.",
+        "as": "এটা চক্ৰীয় চতুৰ্ভুজৰ কোণবোৰৰ অনুপাত 3:5:7:5। আটাইতকৈ ডাঙৰ কোণটো নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "90°",
+          "as": "৯০°"
+        },
+        {
+          "en": "180°",
+          "as": "১৮০°"
+        },
+        {
+          "en": "126°",
+          "as": "১২৬°"
+        },
+        {
+          "en": "54°",
+          "as": "৫৪°"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Largest angle = 360° × 7/(3+5+7+5) = 126°.",
+        "as": "আটাইতকৈ ডাঙৰ কোণ = 360° × 7/(3+5+7+5) = 126°।"
+      }
+    },
+    {
+      "id": "assam-history-medieval-11003",
+      "q": {
+        "en": "Which Ahom king assumed the title 'Swarganarayan' and the Hindu name Suhungmung?",
+        "as": "কোন আহোম ৰজাই 'স্বৰ্গনাৰায়ণ' উপাধি আৰু সুহুংমুং হিন্দু নাম গ্ৰহণ কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Rudra Singha",
+          "as": "ৰুদ্ৰ সিংহ"
+        },
+        {
+          "en": "Sukapha",
+          "as": "চুকাফা"
+        },
+        {
+          "en": "Pratap Singha",
+          "as": "প্ৰতাপ সিংহ"
+        },
+        {
+          "en": "Suhungmung",
+          "as": "চুহুংমুং"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Suhungmung was the first Ahom king to take a Hindu name, Suhungmung Dihingia Raja, and the title Swarganarayan.",
+        "as": "সুহুংমুং প্ৰথম আহোম ৰজা আছিল যিয়ে হিন্দু নাম আৰু স্বৰ্গনাৰায়ণ উপাধি গ্ৰহণ কৰিছিল।"
+      }
+    },
+    {
+      "id": "pipes-and-cisterns-11004",
+      "q": {
+        "en": "Two pipes A and B can fill a tank in 20 hours and 30 hours respectively. With a leak also open, the tank is filled in 15 hours. In how many hours would the leak alone empty the full tank?",
+        "as": "দুটা পাইপ A আৰু B য়ে এটা টেংক ক্ৰমে 20 ঘণ্টা আৰু 30 ঘণ্টাত ভৰ্তি কৰে। এটা লিক খোলা থাকিলে টেংকটো 15 ঘণ্টাত ভৰে। লিকে অকলেই ভৰ্তি টেংকটো কিমান ঘণ্টাত খালী কৰিব?"
+      },
+      "options": [
+        {
+          "en": "60",
+          "as": "৬০"
+        },
+        {
+          "en": "50",
+          "as": "৫০"
+        },
+        {
+          "en": "10",
+          "as": "১০"
+        },
+        {
+          "en": "15",
+          "as": "১৫"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Leak rate = 1/20 + 1/30 - 1/15 = 1/60 per hour, so the leak empties the tank in 60 hours.",
+        "as": "লিকৰ হাৰ = 1/20 + 1/30 - 1/15 = 1/60 প্ৰতি ঘণ্টা, গতিকে লিকে 60 ঘণ্টাত টেংক খালী কৰিব।"
+      }
+    },
+    {
+      "id": "assam-national-parks-11005",
+      "q": {
+        "en": "Kaziranga National Park was inscribed as a UNESCO World Heritage Site in which year?",
+        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান কোন বছৰত ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে তালিকাভুক্ত হয়?"
+      },
+      "options": [
+        {
+          "en": "1992",
+          "as": "1992"
+        },
+        {
+          "en": "1985",
+          "as": "1985"
+        },
+        {
+          "en": "2000",
+          "as": "2000"
+        },
+        {
+          "en": "1972",
+          "as": "1972"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Kaziranga was inscribed as a UNESCO World Heritage Site in 1985.",
+        "as": "কাজিৰঙাক ১৯৮৫ চনত ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে তালিকাভুক্ত কৰা হয়।"
+      }
+    },
+    {
+      "id": "number-alphabet-series-11006",
+      "q": {
+        "en": "Find the next term of the series: 4, 11, 25, 53, 109, ?",
+        "as": "শৃংখলাৰ পৰৱৰ্তী পদ নিৰ্ণয় কৰা: 4, 11, 25, 53, 109, ?"
+      },
+      "options": [
+        {
+          "en": "219",
+          "as": "২১৯"
+        },
+        {
+          "en": "223",
+          "as": "২২৩"
+        },
+        {
+          "en": "221",
+          "as": "২২১"
+        },
+        {
+          "en": "222",
+          "as": "২২২"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Each step multiplies by 2 and then adds +3. 109 × 2 +3 = 221.",
+        "as": "প্ৰতিটো পদত 2 ৰে পূৰণ কৰি +3 যোগ কৰা হয়। 109 × 2 +3 = 221।"
+      }
+    },
+    {
+      "id": "constitution-preamble-rights-11007",
+      "q": {
+        "en": "The anti-defection law is contained in which Schedule of the Constitution?",
+        "as": "দলত্যাগবিৰোধী আইন সংবিধানৰ কোন অনুসূচীত আছে?"
+      },
+      "options": [
+        {
+          "en": "Seventh Schedule",
+          "as": "সপ্তম অনুসূচী"
+        },
+        {
+          "en": "Eleventh Schedule",
+          "as": "একাদশ অনুসূচী"
+        },
+        {
+          "en": "Ninth Schedule",
+          "as": "নৱম অনুসূচী"
+        },
+        {
+          "en": "Tenth Schedule",
+          "as": "দশম অনুসূচী"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Tenth Schedule, added by the 52nd Amendment in 1985, contains the anti-defection provisions.",
+        "as": "১৯৮৫ চনৰ ৫২ সংখ্যক সংশোধনীয়ে যোগ কৰা দশম অনুসূচীত দলত্যাগবিৰোধী বিধান আছে।"
+      }
+    },
+    {
+      "id": "algebra-11008",
+      "q": {
+        "en": "If a + b + c = 9 and ab + bc + ca = 23, find a² + b² + c².",
+        "as": "যদি a + b + c = 9 আৰু ab + bc + ca = 23, তেন্তে a² + b² + c² নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "as": "৩৫"
+        },
+        {
+          "en": "127",
+          "as": "১২৭"
+        },
+        {
+          "en": "58",
+          "as": "৫৮"
+        },
+        {
+          "en": "81",
+          "as": "৮১"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "a²+b²+c² = (a+b+c)² - 2(ab+bc+ca) = 9² - 2×23 = 35.",
+        "as": "a²+b²+c² = (a+b+c)² - 2(ab+bc+ca) = 9² - 2×23 = 35।"
+      }
+    },
+    {
+      "id": "average-11009",
+      "q": {
+        "en": "The average age of 20 students in a class is 15 years. When the teacher joins, the average becomes 15.5 years. Find the teacher's age.",
+        "as": "এখন শ্ৰেণীত 20 জন ছাত্ৰ-ছাত্ৰীৰ গড় বয়স 15 বছৰ। শিক্ষকজনে যোগ দিলে গড় 15.5 বছৰ হয়। শিক্ষকজনৰ বয়স নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "16 years",
+          "as": "১৬ years"
+        },
+        {
+          "en": "25.5 years",
+          "as": "২৫.৫ years"
+        },
+        {
+          "en": "15.5 years",
+          "as": "১৫.৫ years"
+        },
+        {
+          "en": "15 years",
+          "as": "১৫ years"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Teacher's age = 15.5 × 21 - 15 × 20 = 25.5 years.",
+        "as": "শিক্ষকজনৰ বয়স = 15.5 × 21 - 15 × 20 = 25.5 বছৰ।"
+      }
+    },
+    {
+      "id": "cause-effect-11010",
+      "q": {
+        "en": "Statement I: Heavy rainfall occurred in Assam. Statement II: The Brahmaputra crossed the danger mark. Which of the following is correct?",
+        "as": "বিবৃতি I: অসমত প্ৰচণ্ড বৰষুণ হৈছিল। বিবৃতি II: ব্ৰহ্মপুত্ৰই বিপদসীমা অতিক্ৰম কৰিছিল। তলৰ কোনটো শুদ্ধ?"
+      },
+      "options": [
+        {
+          "en": "II is the cause and I is its effect",
+          "as": "II কাৰণ আৰু I তাৰ ফল"
+        },
+        {
+          "en": "Both are effects of a common cause",
+          "as": "দুয়োটাই এটা সাধাৰণ কাৰণৰ ফল"
+        },
+        {
+          "en": "I is the cause and II is its effect",
+          "as": "I কাৰণ আৰু II তাৰ ফল"
+        },
+        {
+          "en": "Both are independent",
+          "as": "দুয়োটাই স্বতন্ত্ৰ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Heavy rain raises the river level, so II is the effect of I.",
+        "as": "প্ৰচণ্ড বৰষুণে নদীৰ জলপৃষ্ঠ বৃদ্ধি কৰে, গতিকে II হ'ল I ৰ ফল।"
+      }
+    },
+    {
+      "id": "surds-and-indices-11011",
+      "q": {
+        "en": "Simplify: √(7 + 2√12)",
+        "as": "সৰল কৰা: √(7 + 2√12)"
+      },
+      "options": [
+        {
+          "en": "√7 + √12",
+          "as": "√7 + √12"
+        },
+        {
+          "en": "3 + √4",
+          "as": "3 + √4"
+        },
+        {
+          "en": "2 - √3",
+          "as": "2 - √3"
+        },
+        {
+          "en": "2 + √3",
+          "as": "2 + √3"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "√(7+2√12) = √(3+4+2√(3×4)) = 2 + √3.",
+        "as": "√(7+2√12) = √(3+4+2√(3×4)) = 2 + √3।"
+      }
+    },
+    {
+      "id": "algebra-11012",
+      "q": {
+        "en": "Solve: 2x + 3y = 18 and 5x -2y = 7. What is x + y?",
+        "as": "সমাধান কৰা: 2x + 3y = 18 আৰু 5x -2y = 7। x + y ৰ মান কিমান?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "as": "৭"
+        },
+        {
+          "en": "-1",
+          "as": "-১"
+        },
+        {
+          "en": "3",
+          "as": "৩"
+        },
+        {
+          "en": "4",
+          "as": "৪"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Solving the two equations gives x = 3, y = 4, so x + y = 7.",
+        "as": "দুয়োটা সমীকৰণ সমাধান কৰিলে x = 3, y = 4 পোৱা যায়, গতিকে x + y = 7।"
+      }
+    },
+    {
+      "id": "prepositions-11013",
+      "q": {
+        "en": "She is good ___ mathematics.",
+        "as": "তাই গণিতত ভাল।"
+      },
+      "options": [
+        {
+          "en": "in",
+          "as": "ত (in)"
+        },
+        {
+          "en": "at",
+          "as": "ত (at)"
+        },
+        {
+          "en": "on",
+          "as": "ত (on)"
+        },
+        {
+          "en": "for",
+          "as": "বাবে (for)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The correct collocation is 'good at' a subject or skill.",
+        "as": "শুদ্ধ সংযোগ হ'ল 'good at'।"
+      }
+    },
+    {
+      "id": "important-days-dates-11014",
+      "q": {
+        "en": "26 November is observed in India as which day?",
+        "as": "ভাৰতত ২৬ নৱেম্বৰ কোন দিৱস হিচাপে পালন কৰা হয়?"
+      },
+      "options": [
+        {
+          "en": "National Education Day",
+          "as": "ৰাষ্ট্ৰীয় শিক্ষা দিৱস"
+        },
+        {
+          "en": "Independence Day",
+          "as": "স্বাধীনতা দিৱস"
+        },
+        {
+          "en": "Constitution Day",
+          "as": "সংবিধান দিৱস"
+        },
+        {
+          "en": "Republic Day",
+          "as": "প্ৰজাতন্ত্ৰ দিৱস"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "26 November is Constitution Day, marking the adoption of the Constitution in 1949.",
+        "as": "২৬ নৱেম্বৰ সংবিধান দিৱস, ১৯৪৯ চনত সংবিধান গ্ৰহণৰ স্মাৰক।"
+      }
+    },
+    {
+      "id": "brahmaputra-barak-11015",
+      "q": {
+        "en": "The Brahmaputra enters Assam near which town?",
+        "as": "ব্ৰহ্মপুত্ৰ অসমত কোন নগৰৰ ওচৰত প্ৰৱেশ কৰে?"
+      },
+      "options": [
+        {
+          "en": "Tezpur",
+          "as": "তেজপুৰ"
+        },
+        {
+          "en": "Dhubri",
+          "as": "ধুবুৰী"
+        },
+        {
+          "en": "Guwahati",
+          "as": "গুৱাহাটী"
+        },
+        {
+          "en": "Sadiya",
+          "as": "সদিয়া"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Brahmaputra enters the Assam plains near Sadiya in the eastern tip of the state.",
+        "as": "ব্ৰহ্মপুত্ৰই ৰাজ্যখনৰ পূব মূৰত সদিয়াৰ ওচৰত অসমৰ সমতলত প্ৰৱেশ কৰে।"
+      }
+    },
+    {
+      "id": "awards-honours-11016",
+      "q": {
+        "en": "Who was the first Assamese to win the Jnanpith Award?",
+        "as": "জ্ঞানপীঠ বঁটা লাভ কৰা প্ৰথম অসমীয়া কোন?"
+      },
+      "options": [
+        {
+          "en": "Birendra Kumar Bhattacharya",
+          "as": "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য"
+        },
+        {
+          "en": "Hemchandra Barua",
+          "as": "হেমচন্দ্ৰ বৰুৱা"
+        },
+        {
+          "en": "Lakshminath Bezbaroa",
+          "as": "লক্ষ্মীনাথ বেজবৰুৱা"
+        },
+        {
+          "en": "Mamoni Raisom Goswami",
+          "as": "মামণি ৰয়ছম গোস্বামী"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Birendra Kumar Bhattacharya won the Jnanpith Award in 1979 for 'Mrityunjay'.",
+        "as": "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্যই ১৯৭৯ চনত 'মৃত্যুঞ্জয়' ৰ বাবে জ্ঞানপীঠ বঁটা লাভ কৰিছিল।"
+      }
+    },
+    {
+      "id": "tenses-rules-11017",
+      "q": {
+        "en": "By the time we reached the station, the train ___.",
+        "as": "আমি ষ্টেচনত উপস্থিত নৌহওঁতেই ৰে'লখন গুচি গৈছিল।"
+      },
+      "options": [
+        {
+          "en": "leaves",
+          "as": "গুচি যায়"
+        },
+        {
+          "en": "had left",
+          "as": "গুচি গৈছিল"
+        },
+        {
+          "en": "has left",
+          "as": "গুচি গৈছে"
+        },
+        {
+          "en": "left",
+          "as": "গুচি গ'ল"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The past perfect 'had left' shows the earlier of two past actions.",
+        "as": "অতীতৰ দুটা কাৰ্যৰ আগৰটো দেখুৱাবলৈ past perfect 'had left' ব্যৱহাৰ হয়।"
+      }
+    },
+    {
+      "id": "indian-history-ancient-11018",
+      "q": {
+        "en": "Which Mauryan emperor is credited with spreading Buddhism to Sri Lanka and other countries?",
+        "as": "কোন মৌৰ্য সম্ৰাটে শ্ৰীলংকা আৰু অন্য দেশত বৌদ্ধ ধৰ্ম প্ৰচাৰৰ কৃতিত্ব পায়?"
+      },
+      "options": [
+        {
+          "en": "Samudragupta",
+          "as": "সমুদ্ৰগুপ্ত"
+        },
+        {
+          "en": "Chandragupta Maurya",
+          "as": "চন্দ্ৰগুপ্ত মৌৰ্য"
+        },
+        {
+          "en": "Ashoka",
+          "as": "অশোক"
+        },
+        {
+          "en": "Bindusara",
+          "as": "বিন্দুসাৰ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Ashoka sent missions, including one led by his son Mahinda, to spread Buddhism.",
+        "as": "অশোকে বৌদ্ধ ধৰ্ম প্ৰচাৰৰ বাবে তেওঁৰ পুত্ৰ মহিন্দাৰ নেতৃত্বত অভিযান পঠিয়াইছিল।"
+      }
+    },
+    {
+      "id": "blood-relations-11019",
+      "q": {
+        "en": "P is the son of Q. Q is the sister of R. R is the father of S. How is P related to S?",
+        "as": "P is the son of Q. Q is the sister of R. R is the father of S. How is P related to S?"
+      },
+      "options": [
+        {
+          "en": "Nephew",
+          "as": "Nephew"
+        },
+        {
+          "en": "Brother",
+          "as": "Brother"
+        },
+        {
+          "en": "Uncle",
+          "as": "Uncle"
+        },
+        {
+          "en": "Cousin",
+          "as": "Cousin"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Q and R are siblings; P is Q's son and S is R's child, so P and S are cousins.",
+        "as": "Q and R are siblings; P is Q's son and S is R's child, so P and S are cousins."
+      }
+    },
+    {
+      "id": "statement-conclusions-11020",
+      "q": {
+        "en": "Statement: All successful candidates who cleared the ADRE wrote the mock tests. Conclusions: I. Some who wrote the mock tests cleared the ADRE. II. Writing mock tests guarantees success.",
+        "as": "বিবৃতি: এডিআৰইত উত্তীৰ্ণ সকলো প্ৰাৰ্থীয়ে মক টেষ্ট লিখিছিল। সিদ্ধান্ত: I. মক টেষ্ট লিখা কিছুমানে এডিআৰইত উত্তীৰ্ণ হৈছে। II. মক টেষ্ট লিখিলে সফলতা নিশ্চিত হয়।"
+      },
+      "options": [
+        {
+          "en": "Only I follows",
+          "as": "কেৱল I অনুসৰণ কৰে"
+        },
+        {
+          "en": "Only II follows",
+          "as": "কেৱল II অনুসৰণ কৰে"
+        },
+        {
+          "en": "Neither I nor II follows",
+          "as": "কোনোটোৱেই অনুসৰণ নকৰে"
+        },
+        {
+          "en": "Both I and II follow",
+          "as": "I আৰু II দুয়োটাই অনুসৰণ কৰে"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The successful candidates are a subset of mock-test writers, so I follows; the statement does not claim that every writer succeeds.",
+        "as": "উত্তীৰ্ণ প্ৰাৰ্থীসকল মক টেষ্ট লিখাসকলৰ উপগোট, গতিকে I অনুসৰণ কৰে; বিবৃতিয়ে প্ৰতিজন লিখাকে সফল বুলি নকয়।"
+      }
+    },
+    {
+      "id": "brahmaputra-barak-11021",
+      "q": {
+        "en": "The Brahmaputra is known as which river in Tibet?",
+        "as": "ব্ৰহ্মপুত্ৰ তিব্বতত কোন নামেৰে জনাজাত?"
+      },
+      "options": [
+        {
+          "en": "Dihang",
+          "as": "দিহাং"
+        },
+        {
+          "en": "Yarlung Tsangpo",
+          "as": "য়াৰ্লুং চাংপো"
+        },
+        {
+          "en": "Siang",
+          "as": "ছিয়াং"
+        },
+        {
+          "en": "Jamuna",
+          "as": "যমুনা"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "In Tibet the Brahmaputra is called the Yarlung Tsangpo.",
+        "as": "তিব্বতত ব্ৰহ্মপুত্ৰক য়াৰ্লুং চাংপো বুলি কোৱা হয়।"
+      }
+    },
+    {
+      "id": "average-11022",
+      "q": {
+        "en": "In a class the ratio of boys to girls is 3:2. The average marks of the boys is 70 and that of the girls is 80. Find the average marks of the whole class.",
+        "as": "এখন শ্ৰেণীত ল'ৰা আৰু ছোৱালীৰ অনুপাত 3:2। ল'ৰাৰ গড় নম্বৰ 70 আৰু ছোৱালীৰ গড় নম্বৰ 80। সমগ্ৰ শ্ৰেণীৰ গড় নম্বৰ নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "as": "৮০"
+        },
+        {
+          "en": "75",
+          "as": "৭৫"
+        },
+        {
+          "en": "74",
+          "as": "৭৪"
+        },
+        {
+          "en": "70",
+          "as": "৭০"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Average = (3×70 + 2×80)/(3+2) = 74.",
+        "as": "গড় = (3×70 + 2×80)/(3+2) = 74।"
+      }
+    },
+    {
+      "id": "assam-natural-resources-11023",
+      "q": {
+        "en": "Which is the largest coalfield of Assam?",
+        "as": "অসমৰ আটাইতকৈ ডাঙৰ কয়লা ক্ষেত্ৰ কোনটো?"
+      },
+      "options": [
+        {
+          "en": "Singareni",
+          "as": "সিংগাৰেনি"
+        },
+        {
+          "en": "Neyveli",
+          "as": "নেইভেলি"
+        },
+        {
+          "en": "Korba",
+          "as": "কোৰবা"
+        },
+        {
+          "en": "Makum",
+          "as": "মাকুম"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Makum coalfield, near Margherita, is the largest coalfield of Assam.",
+        "as": "মাৰ্ঘেৰিটাৰ ওচৰৰ মাকুম কয়লা ক্ষেত্ৰ অসমৰ আটাইতকৈ ডাঙৰ কয়লা ক্ষেত্ৰ।"
+      }
+    },
+    {
+      "id": "coding-decoding-11024",
+      "q": {
+        "en": "In a certain code, CAT is written as DBU. How is DOG written in that code?",
+        "as": "এটা নিৰ্দিষ্ট সংকেতত CAT ক DBU লিখা হয়। সেই সংকেতত DOG ক কেনেকৈ লিখা হ'ব?"
+      },
+      "options": [
+        {
+          "en": "EPH",
+          "as": "EPH"
+        },
+        {
+          "en": "DOG",
+          "as": "DOG"
+        },
+        {
+          "en": "CNF",
+          "as": "CNF"
+        },
+        {
+          "en": "GRJ",
+          "as": "GRJ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Each letter is shifted by +1. So DOG → EPH.",
+        "as": "প্ৰতিটো আখৰ +1 স্থানান্তৰিত হয়। গতিকে DOG → EPH।"
+      }
+    },
+    {
+      "id": "assam-history-ancient-11025",
+      "q": {
+        "en": "Which dynasty succeeded the Varmans in Kamarupa?",
+        "as": "কামৰূপত বৰ্মনসকলৰ পিছত কোন ৰাজবংশে শাসন কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Chutia dynasty",
+          "as": "চুতীয়া ৰাজবংশ"
+        },
+        {
+          "en": "Mlechchha dynasty",
+          "as": "ম্লেচ্ছ ৰাজবংশ"
+        },
+        {
+          "en": "Pala dynasty",
+          "as": "পাল ৰাজবংশ"
+        },
+        {
+          "en": "Koch dynasty",
+          "as": "কোচ ৰাজবংশ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Salasthambha founded the Mlechchha dynasty after the decline of the Varmans.",
+        "as": "বৰ্মনসকলৰ অৱক্ষয়ৰ পিছত শালস্তম্ভই ম্লেচ্ছ ৰাজবংশ প্ৰতিষ্ঠা কৰিছিল।"
+      }
+    },
+    {
+      "id": "world-history-11026",
+      "q": {
+        "en": "Who was the first Secretary-General of the United Nations?",
+        "as": "ৰাষ্ট্ৰসংঘৰ প্ৰথম মহাসচিব কোন আছিল?"
+      },
+      "options": [
+        {
+          "en": "Dag Hammarskjold",
+          "as": "ডাগ হামাৰশ্বোল্ড"
+        },
+        {
+          "en": "Kurt Waldheim",
+          "as": "কাৰ্ট ৱাল্ডহাইম"
+        },
+        {
+          "en": "Trygve Lie",
+          "as": "ট্ৰাইগভে লি"
+        },
+        {
+          "en": "U Thant",
+          "as": "উ থান্ট"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Trygve Lie of Norway was the first Secretary-General of the United Nations.",
+        "as": "নৰৱেৰ ট্ৰাইগভে লি ৰাষ্ট্ৰসংঘৰ প্ৰথম মহাসচিব আছিল।"
+      }
+    },
+    {
+      "id": "mountains-deserts-islands-earthquakes-11027",
+      "q": {
+        "en": "Which desert is considered the driest place on Earth?",
+        "as": "পৃথিৱীৰ আটাইতকৈ শুকান স্থান বুলি কোন মৰুভূমিক গণ্য কৰা হয়?"
+      },
+      "options": [
+        {
+          "en": "Thar Desert",
+          "as": "থাৰ মৰুভূমি"
+        },
+        {
+          "en": "Gobi Desert",
+          "as": "গোবি মৰুভূমি"
+        },
+        {
+          "en": "Sahara Desert",
+          "as": "ছাহাৰা মৰুভূমি"
+        },
+        {
+          "en": "Atacama Desert",
+          "as": "আটাকামা মৰুভূমি"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Atacama Desert in Chile is the driest non-polar desert on Earth.",
+        "as": "চিলিৰ আটাকামা মৰুভূমি পৃথিৱীৰ আটাইতকৈ শুকান অ-মেৰু মৰুভূমি।"
+      }
+    },
+    {
+      "id": "assam-history-modern-11028",
+      "q": {
+        "en": "Which Assamese newspaper was launched in 1846 by the American Baptist Mission?",
+        "as": "১৮৪৬ চনত আমেৰিকান বেপ্তিষ্ট মিছনে আৰম্ভ কৰা অসমীয়া বাতৰি কাকত কোনখন?"
+      },
+      "options": [
+        {
+          "en": "Orunodoi",
+          "as": "অৰুণোদই"
+        },
+        {
+          "en": "Dainik Batori",
+          "as": "দৈনিক বাতৰি"
+        },
+        {
+          "en": "Assam Tribune",
+          "as": "দ্য আছাম ট্ৰিবিউন"
+        },
+        {
+          "en": "Sadhini",
+          "as": "সাধিনী"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Orunodoi was launched in 1846 by the American Baptist Mission and was the first Assamese newspaper.",
+        "as": "অৰুণোদই ১৮৪৬ চনত আমেৰিকান বেপ্তিষ্ট মিছনে আৰম্ভ কৰিছিল আৰু এইখন প্ৰথম অসমীয়া বাতৰি কাকত।"
+      }
+    },
+    {
+      "id": "environment-pollution-11029",
+      "q": {
+        "en": "Which is the largest source of renewable electricity in Assam?",
+        "as": "অসমত নবীকৰণযোগ্য বিদ্যুৎৰ আটাইতকৈ ডাঙৰ উৎস কোনটো?"
+      },
+      "options": [
+        {
+          "en": "Solar power",
+          "as": "সৌৰ শক্তি"
+        },
+        {
+          "en": "Hydropower",
+          "as": "জলবিদ্যুৎ"
+        },
+        {
+          "en": "Wind power",
+          "as": "বায়ু শক্তি"
+        },
+        {
+          "en": "Tidal power",
+          "as": "জোৱাৰ-ভাটাৰ শক্তি"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Hydropower is the largest renewable electricity source in Assam.",
+        "as": "অসমত জলবিদ্যুৎ নবীকৰণযোগ্য বিদ্যুৎৰ আটাইতকৈ ডাঙৰ উৎস।"
+      }
+    },
+    {
+      "id": "odd-one-out-11030",
+      "q": {
+        "en": "Find the odd one out: 121, 144, 169, 180",
+        "as": "অসমটো নিৰ্ণয় কৰা: 121, 144, 169, 180"
+      },
+      "options": [
+        {
+          "en": "144",
+          "as": "144"
+        },
+        {
+          "en": "169",
+          "as": "169"
+        },
+        {
+          "en": "180",
+          "as": "180"
+        },
+        {
+          "en": "121",
+          "as": "121"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "All except 180 are perfect squares.",
+        "as": "All except 180 are perfect squares."
+      }
+    },
+    {
+      "id": "mensuration-3d-11031",
+      "q": {
+        "en": "A solid sphere is melted and recast into smaller spheres, each of radius 1/2 of the original. How many small spheres are obtained?",
+        "as": "এটা গোটা গোলক গলাই মূল গোলকৰ ব্যাসাৰ্ধৰ 1/2 ব্যাসাৰ্ধৰ সৰু গোলকত পুনৰ্গঠন কৰা হয়। কিমানটা সৰু গোলক পোৱা যাব?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "as": "৪"
+        },
+        {
+          "en": "6",
+          "as": "৬"
+        },
+        {
+          "en": "7",
+          "as": "৭"
+        },
+        {
+          "en": "8",
+          "as": "৮"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Number = (R/r)³ = (2)³ = 8.",
+        "as": "সংখ্যা = (R/r)³ = (2)³ = 8।"
+      }
+    },
+    {
+      "id": "assam-history-ancient-11032",
+      "q": {
+        "en": "The capital of the Varman rulers of Kamarupa was which city?",
+        "as": "কামৰূপৰ বৰ্মন শাসকসকলৰ ৰাজধানী কোন নগৰ আছিল?"
+      },
+      "options": [
+        {
+          "en": "Pragjyotishpura",
+          "as": "প্ৰাগজ্যোতিষপুৰ"
+        },
+        {
+          "en": "Rangpur",
+          "as": "ৰংপুৰ"
+        },
+        {
+          "en": "Kamatapur",
+          "as": "কামতাপুৰ"
+        },
+        {
+          "en": "Sadiya",
+          "as": "সদিয়া"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The Varman kings ruled from Pragjyotishpura, identified with present-day Guwahati.",
+        "as": "বৰ্মন ৰজাসকলে প্ৰাগজ্যোতিষপুৰৰ পৰা শাসন কৰিছিল, যি বৰ্তমানৰ গুৱাহাটী।"
+      }
+    },
+    {
+      "id": "indian-history-ancient-11033",
+      "q": {
+        "en": "Who is the author of the ancient treatise 'Arthashastra'?",
+        "as": "প্ৰাচীন গ্ৰন্থ 'অৰ্থশাস্ত্ৰ' ৰ লেখক কোন?"
+      },
+      "options": [
+        {
+          "en": "Megasthenes",
+          "as": "মেগাস্থিনিছ"
+        },
+        {
+          "en": "Chanakya",
+          "as": "চাণক্য"
+        },
+        {
+          "en": "Kalidasa",
+          "as": "কালিদাস"
+        },
+        {
+          "en": "Panini",
+          "as": "পাণিনি"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Chanakya, also known as Kautilya, wrote the Arthashastra.",
+        "as": "চাণক্য, যাৰ আন নাম কৌটিল্য, অৰ্থশাস্ত্ৰ ৰচনা কৰিছিল।"
+      }
+    },
+    {
+      "id": "assam-folk-culture-11034",
+      "q": {
+        "en": "Kati Bihu is associated with which practice?",
+        "as": "কাতি বিহু কোনটো প্ৰথাৰ সৈতে জড়িত?"
+      },
+      "options": [
+        {
+          "en": "Boat racing",
+          "as": "নাও দৌৰ"
+        },
+        {
+          "en": "Harvesting jute",
+          "as": "পাট চপোৱা"
+        },
+        {
+          "en": "Lighting earthen lamps in paddy fields",
+          "as": "ধাননিৰ পথাৰত মাটিৰ চাকি জ্বলোৱা"
+        },
+        {
+          "en": "Wearing new clothes",
+          "as": "নতুন কাপোৰ পৰিধান কৰা"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "On Kati Bihu people light earthen lamps, called saki, in paddy fields to welcome the harvest.",
+        "as": "কাতি বিহুত লোকসকলে শস্য আদৰিবলৈ ধাননি পথাৰত চাকি জ্বলায়।"
+      }
+    },
+    {
+      "id": "brahmaputra-barak-11035",
+      "q": {
+        "en": "In Bangladesh, the Barak River splits into which two rivers?",
+        "as": "বাংলাদেশত বৰাক নদী কোন দুখন নদীত বিভক্ত হয়?"
+      },
+      "options": [
+        {
+          "en": "Padma and Meghna",
+          "as": "পদ্মা আৰু মেঘনা"
+        },
+        {
+          "en": "Karnaphuli and Feni",
+          "as": "কৰ্ণফুলী আৰু ফেনী"
+        },
+        {
+          "en": "Teesta and Jaldhaka",
+          "as": "তিস্তা আৰু জলঢাকা"
+        },
+        {
+          "en": "Surma and Kushiyara",
+          "as": "সুৰমা আৰু কুশিয়াৰা"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "At Zakiganj the Barak divides into the Surma and the Kushiyara.",
+        "as": "জকিগঞ্জত বৰাক নদী সুৰমা আৰু কুষিয়াৰাত বিভক্ত হয়।"
+      }
+    },
+    {
+      "id": "antonyms-11036",
+      "q": {
+        "en": "Choose the antonym of 'benevolent'.",
+        "as": "'benevolent' ৰ বিপৰীত শব্দ বাছনি কৰা।"
+      },
+      "options": [
+        {
+          "en": "malevolent",
+          "as": "দুৰ্ভাৱনাপূৰ্ণ"
+        },
+        {
+          "en": "generous",
+          "as": "উদাৰ"
+        },
+        {
+          "en": "kind",
+          "as": "দয়ালু"
+        },
+        {
+          "en": "charitable",
+          "as": "দানশীল"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "'Benevolent' means kind; its antonym is 'malevolent', meaning wishing harm.",
+        "as": "'Benevolent' অৰ্থাৎ দয়ালু; ইয়াৰ বিপৰীত 'malevolent', অৰ্থাৎ অনিষ্ট কামনা কৰা।"
+      }
+    },
+    {
+      "id": "assam-folk-culture-11037",
+      "q": {
+        "en": "Jhumur is a folk dance mainly associated with which group of Assam?",
+        "as": "ঝুমুৰ মূলতঃ অসমৰ কোন গোটৰ সৈতে জড়িত লোকনৃত্য?"
+      },
+      "options": [
+        {
+          "en": "Bodo",
+          "as": "বড়ো"
+        },
+        {
+          "en": "Tea garden communities",
+          "as": "চাহ বাগিচা সম্প্ৰদায়"
+        },
+        {
+          "en": "Dimasa",
+          "as": "ডিমাছা"
+        },
+        {
+          "en": "Mising",
+          "as": "মিচিং"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Jhumur is the folk dance of the tea garden communities of Assam.",
+        "as": "ঝুমুৰ অসমৰ চাহ বাগিচা সম্প্ৰদায়ৰ লোকনৃত্য।"
+      }
+    },
+    {
+      "id": "number-system-11038",
+      "q": {
+        "en": "What is the least number that must be added to 4567 so that the sum is exactly divisible by 12?",
+        "as": "4567 লৈ সৰ্বনিম্ন কিমান যোগ কৰিলে যোগফল 12 ৰে সম্পূৰ্ণ বিভাজ্য হ'ব?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "as": "৬"
+        },
+        {
+          "en": "12",
+          "as": "১২"
+        },
+        {
+          "en": "5",
+          "as": "৫"
+        },
+        {
+          "en": "7",
+          "as": "৭"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "4567 ÷ 12 leaves remainder 7. Least addition = 12 - 7 = 5.",
+        "as": "4567 ÷ 12 ৰ অৱশেষ 7। সৰ্বনিম্ন যোগ = 12 - 7 = 5।"
+      }
+    },
+    {
+      "id": "assam-history-modern-11039",
+      "q": {
+        "en": "The Assam Accord was signed in which year?",
+        "as": "অসম চুক্তি কোন বছৰত স্বাক্ষৰিত হৈছিল?"
+      },
+      "options": [
+        {
+          "en": "1990",
+          "as": "1990"
+        },
+        {
+          "en": "2001",
+          "as": "2001"
+        },
+        {
+          "en": "1979",
+          "as": "1979"
+        },
+        {
+          "en": "1985",
+          "as": "1985"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Assam Accord was signed on 15 August 1985.",
+        "as": "১৯৮৫ চনৰ ১৫ আগষ্টত অসম চুক্তি স্বাক্ষৰিত হৈছিল।"
+      }
+    },
+    {
+      "id": "assam-history-ancient-11040",
+      "q": {
+        "en": "Which Chinese pilgrim visited Kamarupa during the reign of Bhaskaravarman?",
+        "as": "ভাস্কৰবৰ্মনৰ ৰাজত্বকালত কোন চীনা পৰিৱ্ৰাজকে কামৰূপ ভ্ৰমণ কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Hiuen Tsang",
+          "as": "হিউয়েন চাঙ"
+        },
+        {
+          "en": "Megasthenes",
+          "as": "মেগাস্থিনিছ"
+        },
+        {
+          "en": "Fa-Hien",
+          "as": "ফা-হিয়েন"
+        },
+        {
+          "en": "I-tsing",
+          "as": "ই-চিং"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Hiuen Tsang (Xuanzang) visited Kamarupa around 643 CE and met Bhaskaravarman.",
+        "as": "হিউয়েন চাঙে প্ৰায় ৬৪৩ খ্ৰীষ্টাব্দত কামৰূপ ভ্ৰমণ কৰি ভাস্কৰবৰ্মনক লগ পাইছিল।"
+      }
+    },
+    {
+      "id": "boats-and-streams-11041",
+      "q": {
+        "en": "A boat whose speed in still water is 10 km/h goes 24 km downstream and returns to the starting point. If the stream flows at 2 km/h, find the total time taken.",
+        "as": "স্থিৰ পানীত 10 কিমি/ঘণ্টা গতিৰ এখন নাওৱে 24 কিমি সোঁতৰ দিশে গৈ উভতি আহে। সোঁতৰ গতি 2 কিমি/ঘণ্টা হ'লে মুঠ সময় নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "4.8 hours",
+          "as": "৪.৮ hours"
+        },
+        {
+          "en": "5 hours",
+          "as": "৫ hours"
+        },
+        {
+          "en": "2 hours",
+          "as": "২ hours"
+        },
+        {
+          "en": "3 hours",
+          "as": "৩ hours"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Time = 24/(10-2) + 24/(10+2) = 3 + 2 = 5 hours.",
+        "as": "সময় = 24/(10-2) + 24/(10+2) = 3 + 2 = 5 ঘণ্টা।"
+      }
+    },
+    {
+      "id": "president-pm-governor-cm-11042",
+      "q": {
+        "en": "Who appoints the Governor of a state?",
+        "as": "ৰাজ্যৰ ৰাজ্যপালক কোনে নিয়োগ কৰে?"
+      },
+      "options": [
+        {
+          "en": "Prime Minister",
+          "as": "প্ৰধানমন্ত্ৰী"
+        },
+        {
+          "en": "Chief Justice of India",
+          "as": "ভাৰতৰ মুখ্য ন্যায়াধীশ"
+        },
+        {
+          "en": "President of India",
+          "as": "ভাৰতৰ ৰাষ্ট্ৰপতি"
+        },
+        {
+          "en": "State Legislature",
+          "as": "ৰাজ্য বিধানমণ্ডল"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Governor is appointed by the President of India.",
+        "as": "ৰাজ্যপালক ভাৰতৰ ৰাষ্ট্ৰপতিয়ে নিয়োগ কৰে।"
+      }
+    },
+    {
+      "id": "world-history-11043",
+      "q": {
+        "en": "The French Revolution began in which year?",
+        "as": "ফৰাচী বিপ্লৱ কোন বছৰত আৰম্ভ হৈছিল?"
+      },
+      "options": [
+        {
+          "en": "1917",
+          "as": "1917"
+        },
+        {
+          "en": "1848",
+          "as": "1848"
+        },
+        {
+          "en": "1776",
+          "as": "1776"
+        },
+        {
+          "en": "1789",
+          "as": "1789"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The French Revolution began in 1789 with the storming of the Bastille.",
+        "as": "১৭৮৯ চনত বাষ্টিল দুৰ্গত আক্ৰমণৰ সৈতে ফৰাচী বিপ্লৱ আৰম্ভ হৈছিল।"
+      }
+    },
+    {
+      "id": "assam-national-parks-11044",
+      "q": {
+        "en": "Raimona National Park, notified in 2021, lies in which district of Assam?",
+        "as": "২০২১ চনত ঘোষিত ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোন জিলাত অৱস্থিত?"
+      },
+      "options": [
+        {
+          "en": "Kokrajhar",
+          "as": "কোকৰাঝাৰ"
+        },
+        {
+          "en": "Golaghat",
+          "as": "গোলাঘাট"
+        },
+        {
+          "en": "Tinsukia",
+          "as": "তিনিচুকীয়া"
+        },
+        {
+          "en": "Sonitpur",
+          "as": "শোণিতপুৰ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Raimona National Park lies in the Kokrajhar district, in the Chirang-Ripu elephant reserve landscape.",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান কোকৰাঝাৰ জিলাত, চিৰাং-ৰিপু হাতী সংৰক্ষিত অঞ্চলত অৱস্থিত।"
+      }
+    },
+    {
+      "id": "assam-natural-resources-11045",
+      "q": {
+        "en": "Which variety of silk, known as golden silk, is unique to Assam?",
+        "as": "সোণালী পাট বুলি জনাজাত কোনটো পাট অসমৰ বাবে অনন্য?"
+      },
+      "options": [
+        {
+          "en": "Eri",
+          "as": "এৰী"
+        },
+        {
+          "en": "Muga",
+          "as": "মুগা"
+        },
+        {
+          "en": "Tasar",
+          "as": "তছৰ"
+        },
+        {
+          "en": "Pat",
+          "as": "পাট"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Muga silk, produced by Antheraea assamensis, is the golden silk unique to Assam.",
+        "as": "এন্থেৰিয়া অসমেন্সিছে উৎপাদন কৰা মুগা পাট অসমৰ অনন্য সোণালী পাট।"
+      }
+    },
+    {
+      "id": "inequality-11046",
+      "q": {
+        "en": "Statements: A > B ≥ C = D < E ≤ F Conclusions: I. A > D II. F > D Which conclusion(s) follow?",
+        "as": "বিবৃতি: A > B ≥ C = D < E ≤ F সিদ্ধান্ত: I. A > D II. F > D কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+      },
+      "options": [
+        {
+          "en": "Only I follows",
+          "as": "কেৱল I অনুসৰণ কৰে"
+        },
+        {
+          "en": "Neither I nor II follows",
+          "as": "I বা II কোনোটোৱেই অনুসৰণ নকৰে"
+        },
+        {
+          "en": "Both I and II follow",
+          "as": "I আৰু II দুয়োটাই অনুসৰণ কৰে"
+        },
+        {
+          "en": "Only II follows",
+          "as": "কেৱল II অনুসৰণ কৰে"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "A > B ≥ C = D gives A > D; D < E ≤ F gives F > D.",
+        "as": "A > B ≥ C = D gives A > D; D < E ≤ F gives F > D."
+      }
+    },
+    {
+      "id": "synonyms-11047",
+      "q": {
+        "en": "Choose the synonym of 'obstinate'.",
+        "as": "'obstinate' ৰ সমাৰ্থক শব্দ বাছনি কৰা।"
+      },
+      "options": [
+        {
+          "en": "timid",
+          "as": "ভয়াতুৰ"
+        },
+        {
+          "en": "flexible",
+          "as": "নমনীয়"
+        },
+        {
+          "en": "generous",
+          "as": "উদাৰ"
+        },
+        {
+          "en": "stubborn",
+          "as": "একগুৱা"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "'Obstinate' means stubborn or refusing to change one's opinion.",
+        "as": "'Obstinate' অৰ্থাৎ একগুৱা বা নিজৰ মত সলনি নকৰা।"
+      }
+    },
+    {
+      "id": "mensuration-2d-11048",
+      "q": {
+        "en": "Find the area of a sector of a circle of radius 14 cm whose central angle is 90°. (Take π = 22/7)",
+        "as": "14 ছেমি ব্যাসাৰ্ধৰ বৃত্তৰ 90° কেন্দ্ৰীয় কোণৰ বৃত্তখণ্ডৰ কালি নিৰ্ণয় কৰা। (π = 22/7 লোৱা)"
+      },
+      "options": [
+        {
+          "en": "154 cm²",
+          "as": "১৫৪ cm²"
+        },
+        {
+          "en": "22 cm²",
+          "as": "২২ cm²"
+        },
+        {
+          "en": "616 cm²",
+          "as": "৬১৬ cm²"
+        },
+        {
+          "en": "169.4 cm²",
+          "as": "১৬৯.৪ cm²"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Area = (θ/360)πr² = (90/360) × (22/7) × 14² = 154 cm².",
+        "as": "কালি = (θ/360)πr² = (90/360) × (22/7) × 14² = 154 ছেমি²।"
+      }
+    },
+    {
+      "id": "president-pm-governor-cm-11049",
+      "q": {
+        "en": "The President of India can be removed from office through which process?",
+        "as": "ভাৰতৰ ৰাষ্ট্ৰপতিপদৰ পৰা কোন প্ৰক্ৰিয়াৰে অপসাৰণ কৰিব পাৰি?"
+      },
+      "options": [
+        {
+          "en": "No-confidence motion",
+          "as": "অবিশ্বাস প্ৰস্তাৱ"
+        },
+        {
+          "en": "Impeachment",
+          "as": "অভিযোগৰ জৰিয়তে অপসাৰণ"
+        },
+        {
+          "en": "Writ of mandamus",
+          "as": "মেণ্ডামাছ ৰিট"
+        },
+        {
+          "en": "Plebiscite",
+          "as": "জনমত সংগ্ৰহ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The President can be removed by impeachment for violation of the Constitution under Article 61.",
+        "as": "অনুচ্ছেদ ৬১ ৰ অধীনত সংবিধান লঙ্ঘনৰ বাবে ৰাষ্ট্ৰপতিপদৰ পৰা অপসাৰণ কৰিব পাৰি।"
+      }
+    },
+    {
+      "id": "number-system-11050",
+      "q": {
+        "en": "Find the remainder when 7^84 is divided by 5.",
+        "as": "7^84 ক 5 ৰে হৰণ কৰিলে কিমান অৱশেষ থাকিব?"
+      },
+      "options": [
+        {
+          "en": "1.1",
+          "as": "১.১"
+        },
+        {
+          "en": "2",
+          "as": "২"
+        },
+        {
+          "en": "1",
+          "as": "১"
+        },
+        {
+          "en": "3",
+          "as": "৩"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The powers of 7 modulo 5 repeat in a cycle; 84 falls on the position that leaves remainder 1.",
+        "as": "5 ৰ সাপেক্ষে 7 ৰ ঘাতবোৰ এটা চক্ৰত পুনৰাবৃত্তি হয়; 84 য়ে অৱশেষ 1 ৰ স্থানত পৰে।"
+      }
+    },
+    {
+      "id": "assam-folk-culture-11051",
+      "q": {
+        "en": "Bagurumba is the traditional dance of which community of Assam?",
+        "as": "বাগৰুম্বা অসমৰ কোন জনগোষ্ঠীৰ পৰম্পৰাগত নৃত্য?"
+      },
+      "options": [
+        {
+          "en": "Rabha",
+          "as": "ৰাভা"
+        },
+        {
+          "en": "Karbi",
+          "as": "কাৰ্বি"
+        },
+        {
+          "en": "Mising",
+          "as": "মিচিং"
+        },
+        {
+          "en": "Bodo",
+          "as": "বড়ো"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Bagurumba is the traditional dance of the Bodo community, performed during Bwisagu.",
+        "as": "বাগৰুম্বা বড়ো জনগোষ্ঠীৰ পৰম্পৰাগত নৃত্য, যি বিছাগুত পৰিবেশন কৰা হয়।"
+      }
+    },
+    {
+      "id": "narration-11052",
+      "q": {
+        "en": "Change into indirect speech: He said, 'I will come tomorrow.'",
+        "as": "পৰোক্ষ উক্তি কৰা: He said, 'I will come tomorrow.'"
+      },
+      "options": [
+        {
+          "en": "He said that he would come the next day.",
+          "as": "তেওঁ ক'লে যে তেওঁ পিছদিনা আহিব। (He said that he would come the next day.)"
+        },
+        {
+          "en": "He says that he would come tomorrow.",
+          "as": "তেওঁ কয় যে তেওঁ কাইলৈ আহিব। (He says that he would come tomorrow.)"
+        },
+        {
+          "en": "He told that he will come the next day.",
+          "as": "তেওঁ ক'লে যে তেওঁ পিছদিনা আহিব। (He told that he will come the next day.)"
+        },
+        {
+          "en": "He said that he will come tomorrow.",
+          "as": "তেওঁ ক'লে যে তেওঁ কাইলৈ আহিব। (He said that he will come tomorrow.)"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "'Will' changes to 'would' and 'tomorrow' to 'the next day' in indirect speech.",
+        "as": "পৰোক্ষ উক্তিত 'will' → 'would' আৰু 'tomorrow' → 'the next day' হয়।"
+      }
+    },
+    {
+      "id": "direction-distance-11053",
+      "q": {
+        "en": "A man walks N 5 km, E 3 km, S 5 km, E 2 km in that order. How far and in which direction is he from his starting point?",
+        "as": "এজন মানুহে ক্ৰমে N 5 km, E 3 km, S 5 km, E 2 km খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+      },
+      "options": [
+        {
+          "en": "5 km north",
+          "as": "5 km north"
+        },
+        {
+          "en": "5 km east",
+          "as": "5 km east"
+        },
+        {
+          "en": "5 km west",
+          "as": "5 km west"
+        },
+        {
+          "en": "6 km east",
+          "as": "6 km east"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Taking the start as the origin, the final position is (5, 0); the displacement is 5 km east.",
+        "as": "আৰম্ভণি বিন্দুক মূলবিন্দু ধৰিলে শেষ অৱস্থান (5, 0); সৰণ 5 km east।"
+      }
+    },
+    {
+      "id": "profit-loss-11054",
+      "q": {
+        "en": "Two articles are sold for ₹990 each. On one the shopkeeper gains 10% and on the other he loses 10%. What is his overall loss per cent?",
+        "as": "দুটা বস্তু প্ৰতিটো ₹990 ত বিক্ৰী কৰা হয়। এটাত 10% লাভ আৰু আনটোত 10% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "as": "১০%"
+        },
+        {
+          "en": "No profit, no loss",
+          "as": "No profit, no loss"
+        },
+        {
+          "en": "1%",
+          "as": "১%"
+        },
+        {
+          "en": "20%",
+          "as": "২০%"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Equal selling prices with equal gain and loss per cent always give a loss of a²/100 = 10²/100 = 1%.",
+        "as": "সমান বিক্ৰী মূল্যত সমান লাভ আৰু লোকচান শতাংশ থাকিলে সদায় a²/100 = 10²/100 = 1% লোকচান হয়।"
+      }
+    },
+    {
+      "id": "indian-history-modern-11055",
+      "q": {
+        "en": "The Rowlatt Act was passed in which year?",
+        "as": "ৰাওলাট আইন কোন বছৰত গৃহীত হৈছিল?"
+      },
+      "options": [
+        {
+          "en": "1935",
+          "as": "1935"
+        },
+        {
+          "en": "1909",
+          "as": "1909"
+        },
+        {
+          "en": "1942",
+          "as": "1942"
+        },
+        {
+          "en": "1919",
+          "as": "1919"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Rowlatt Act was passed in 1919 and led to nationwide protests.",
+        "as": "ৰাওলাট আইন ১৯১৯ চনত গৃহীত হয় আৰু দেশজুৰি প্ৰতিবাদৰ সূচনা কৰে।"
+      }
+    },
+    {
+      "id": "assam-india-current-affairs-11056",
+      "q": {
+        "en": "Who was the Chief Minister of Assam in 2024?",
+        "as": "২০২৪ চনত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
+      },
+      "options": [
+        {
+          "en": "Himanta Biswa Sarma",
+          "as": "হিমন্ত বিশ্ব শৰ্মা"
+        },
+        {
+          "en": "Sarbananda Sonowal",
+          "as": "সৰ্বানন্দ সোনোৱাল"
+        },
+        {
+          "en": "Tarun Gogoi",
+          "as": "তৰুণ গগৈ"
+        },
+        {
+          "en": "Prafulla Kumar Mahanta",
+          "as": "প্ৰফুল্ল কুমাৰ মহন্ত"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Himanta Biswa Sarma was the Chief Minister of Assam in 2024.",
+        "as": "২০২৪ চনত হিমন্ত বিশ্ব শৰ্মা অসমৰ মুখ্যমন্ত্ৰী আছিল।"
+      }
+    },
+    {
+      "id": "assam-history-ancient-11057",
+      "q": {
+        "en": "Who founded the Varman dynasty of Kamarupa?",
+        "as": "কামৰূপৰ বৰ্মন ৰাজবংশৰ প্ৰতিষ্ঠাতা কোন?"
+      },
+      "options": [
+        {
+          "en": "Bhaskaravarman",
+          "as": "ভাস্কৰবৰ্মন"
+        },
+        {
+          "en": "Pushyavarman",
+          "as": "পুষ্যভৰ্মন"
+        },
+        {
+          "en": "Balavarman",
+          "as": "বলভৰ্মন"
+        },
+        {
+          "en": "Samudravarman",
+          "as": "সমুদ্ৰভৰ্মন"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Pushyavarman founded the Varman dynasty in the fourth century CE.",
+        "as": "চতুৰ্থ শতিকাত পুষ্যভৰ্মনে বৰ্মন ৰাজবংশ প্ৰতিষ্ঠা কৰিছিল।"
+      }
+    },
+    {
+      "id": "sports-11058",
+      "q": {
+        "en": "The term 'googly' is associated with which sport?",
+        "as": "'গুগলি' শব্দটো কোন ক্ৰীড়াৰ সৈতে জড়িত?"
+      },
+      "options": [
+        {
+          "en": "Football",
+          "as": "ফুটবল"
+        },
+        {
+          "en": "Tennis",
+          "as": "টেনিছ"
+        },
+        {
+          "en": "Cricket",
+          "as": "ক্ৰিকেট"
+        },
+        {
+          "en": "Hockey",
+          "as": "হকী"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "A googly is a deceptive leg-spin delivery in cricket.",
+        "as": "গুগলি ক্ৰিকেটত এটা বিভ্ৰান্তিকৰ লেগ-স্পিন বল।"
+      }
+    },
+    {
+      "id": "error-detection-11059",
+      "q": {
+        "en": "Find the error: 'One of my friend is a doctor.'",
+        "as": "ত্ৰুটি বিচাৰা: 'One of my friend is a doctor.'"
+      },
+      "options": [
+        {
+          "en": "my should be mine",
+          "as": "my ৰ সলনি mine হ'ব"
+        },
+        {
+          "en": "is should be are",
+          "as": "is ৰ সলনি are হ'ব"
+        },
+        {
+          "en": "No error",
+          "as": "কোনো ত্ৰুটি নাই"
+        },
+        {
+          "en": "friend should be friends",
+          "as": "friend ৰ সলনি friends হ'ব"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "'One of' is followed by a plural noun, so 'friends' is correct.",
+        "as": "'One of' ৰ পিছত বহুবচন বিশেষ্য আহে, গতিকে 'friends' শুদ্ধ।"
+      }
+    },
+    {
+      "id": "government-schemes-11060",
+      "q": {
+        "en": "Atal Amrit Abhiyan is associated with which sector?",
+        "as": "অটল অমৃত অভিযান কোন খণ্ডৰ সৈতে জড়িত?"
+      },
+      "options": [
+        {
+          "en": "Health",
+          "as": "স্বাস্থ্য"
+        },
+        {
+          "en": "Education",
+          "as": "শিক্ষা"
+        },
+        {
+          "en": "Transport",
+          "as": "পৰিবহণ"
+        },
+        {
+          "en": "Agriculture",
+          "as": "কৃষি"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Atal Amrit Abhiyan provides cashless treatment for specified diseases in Assam.",
+        "as": "অটল অমৃত অভিযানে অসমত নিৰ্দিষ্ট ৰোগৰ বাবে নগদবিহীন চিকিৎসা প্ৰদান কৰে।"
+      }
+    },
+    {
+      "id": "sports-11061",
+      "q": {
+        "en": "Who was the first Indian woman to win an Olympic medal?",
+        "as": "অলিম্পিক পদক জয় কৰা প্ৰথম ভাৰতীয় মহিলা কোন?"
+      },
+      "options": [
+        {
+          "en": "P. T. Usha",
+          "as": "পি টি উষা"
+        },
+        {
+          "en": "Karnam Malleswari",
+          "as": "কৰ্ণম মালেশ্বৰী"
+        },
+        {
+          "en": "Mary Kom",
+          "as": "মেৰী কম"
+        },
+        {
+          "en": "Saina Nehwal",
+          "as": "সাইনা নেহৱাল"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Karnam Malleswari won a bronze in weightlifting at the 2000 Sydney Olympics.",
+        "as": "কৰ্ণম মালেশ্বৰীয়ে ২০০০ চনৰ ছিডনী অলিম্পিকত ভাৰোত্তোলনত ব্ৰঞ্জ পদক লাভ কৰিছিল।"
+      }
+    },
+    {
+      "id": "constitution-preamble-rights-11062",
+      "q": {
+        "en": "The right to education was made a Fundamental Right by which Amendment?",
+        "as": "শিক্ষাৰ অধিকাৰক কোন সংশোধনীয়ে মৌলিক অধিকাৰ কৰি তুলিছিল?"
+      },
+      "options": [
+        {
+          "en": "42nd Amendment",
+          "as": "৪২ সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "61st Amendment",
+          "as": "৬১ সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "86th Amendment",
+          "as": "৮৬ সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "44th Amendment",
+          "as": "৪৪ সংখ্যক সংশোধনী"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The 86th Amendment Act, 2002, inserted Article 21A, making elementary education a Fundamental Right.",
+        "as": "২০০২ চনৰ ৮৬ সংখ্যক সংশোধনী আইনে অনুচ্ছেদ ২১এ যোগ কৰি প্ৰাথমিক শিক্ষাক মৌলিক অধিকাৰ কৰিছিল।"
+      }
+    },
+    {
+      "id": "percentage-11063",
+      "q": {
+        "en": "The population of a town is 10000. It increases by 10% in the first year and by 20% in the second year. Find the population after two years.",
+        "as": "এখন নগৰৰ জনসংখ্যা 10000। প্ৰথম বছৰত 10% আৰু দ্বিতীয় বছৰত 20% বৃদ্ধি পায়। দুবছৰৰ পিছত জনসংখ্যা নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "13000",
+          "as": "১৩০০০"
+        },
+        {
+          "en": "14520",
+          "as": "১৪৫২০"
+        },
+        {
+          "en": "10200",
+          "as": "১০২০০"
+        },
+        {
+          "en": "13200",
+          "as": "১৩২০০"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Population = 10000(1 + 10/100)(1 + 20/100) = 13200.",
+        "as": "জনসংখ্যা = 10000(1 + 10/100)(1 + 20/100) = 13200।"
+      }
+    },
+    {
+      "id": "simple-compound-interest-11064",
+      "q": {
+        "en": "Find the difference between the compound interest and the simple interest on ₹8000 for 2 years at 10% per annum.",
+        "as": "বছৰি 10% হাৰত ₹8000 ৰ ওপৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ মাজৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "₹80",
+          "as": "₹৮০"
+        },
+        {
+          "en": "₹40",
+          "as": "₹৪০"
+        },
+        {
+          "en": "₹160",
+          "as": "₹১৬০"
+        },
+        {
+          "en": "₹800",
+          "as": "₹৮০০"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Difference = P(r/100)² = 8000 × (10/100)² = ₹80.",
+        "as": "পাৰ্থক্য = P(r/100)² = 8000 × (10/100)² = ₹80।"
+      }
+    },
+    {
+      "id": "sentence-rearrangement-11065",
+      "q": {
+        "en": "Rearrange the parts to form a meaningful sentence: (P) the students (Q) were asked (R) to submit (S) their assignments",
+        "as": "অৰ্থপূৰ্ণ বাক্য গঠন কৰিবলৈ অংশবোৰ সজোৱা: (P) the students (Q) were asked (R) to submit (S) their assignments"
+      },
+      "options": [
+        {
+          "en": "P-S-R-Q",
+          "as": "P-S-R-Q"
+        },
+        {
+          "en": "P-Q-R-S",
+          "as": "P-Q-R-S"
+        },
+        {
+          "en": "P-R-Q-S",
+          "as": "P-R-Q-S"
+        },
+        {
+          "en": "Q-P-R-S",
+          "as": "Q-P-R-S"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The correct sentence is 'The students were asked to submit their assignments.'",
+        "as": "শুদ্ধ বাক্য হ'ল 'The students were asked to submit their assignments.'।"
+      }
+    },
+    {
+      "id": "panchayati-raj-11066",
+      "q": {
+        "en": "The Gram Sabha consists of which persons?",
+        "as": "গ্ৰাম সভাৰ সদস্য কোনসকল?"
+      },
+      "options": [
+        {
+          "en": "Only village elders",
+          "as": "কেৱল গাঁৱৰ প্ৰবীণসকল"
+        },
+        {
+          "en": "Only elected panchayat members",
+          "as": "কেৱল নিৰ্বাচিত পঞ্চায়ত সদস্য"
+        },
+        {
+          "en": "All registered voters of the village",
+          "as": "গাঁৱৰ সকলো পঞ্জীয়নভুক্ত ভোটাৰ"
+        },
+        {
+          "en": "Only women voters",
+          "as": "কেৱল মহিলা ভোটাৰ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Gram Sabha consists of all persons registered in the electoral rolls of a village.",
+        "as": "গ্ৰাম সভাত গাঁৱৰ ভোটাৰ তালিকাত পঞ্জীয়নভুক্ত সকলো ব্যক্তি অন্তৰ্ভুক্ত।"
+      }
+    },
+    {
+      "id": "environment-pollution-11067",
+      "q": {
+        "en": "Which gas is the largest contributor to the greenhouse effect?",
+        "as": "গ্ৰীণহাউছ প্ৰভাৱত আটাইতকৈ বেছি অৱদান যোগোৱা গেছ কোনটো?"
+      },
+      "options": [
+        {
+          "en": "Nitrogen",
+          "as": "নাইট্ৰজেন"
+        },
+        {
+          "en": "Oxygen",
+          "as": "অক্সিজেন"
+        },
+        {
+          "en": "Helium",
+          "as": "হিলিয়াম"
+        },
+        {
+          "en": "Carbon dioxide",
+          "as": "কাৰ্বন ডাইঅক্সাইড"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Carbon dioxide is the largest contributor to the greenhouse effect.",
+        "as": "কাৰ্বন ডাইঅক্সাইড গ্ৰীণহাউছ প্ৰভাৱত আটাইতকৈ বেছি অৱদান যোগায়।"
+      }
+    },
+    {
+      "id": "oceans-currents-trenches-rivers-lakes-11068",
+      "q": {
+        "en": "Which is the longest river of Asia?",
+        "as": "এছিয়াৰ আটাইতকৈ দীঘল নদী কোনখন?"
+      },
+      "options": [
+        {
+          "en": "Yangtze",
+          "as": "য়াংত্জি"
+        },
+        {
+          "en": "Mekong",
+          "as": "মেকং"
+        },
+        {
+          "en": "Ganges",
+          "as": "গংগা"
+        },
+        {
+          "en": "Indus",
+          "as": "সিন্ধু"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The Yangtze, about 6,300 km long, is the longest river in Asia.",
+        "as": "প্ৰায় ৬,৩০০ কিমি দীঘল য়াংত্জি এছিয়াৰ আটাইতকৈ দীঘল নদী।"
+      }
+    },
+    {
+      "id": "data-interpretation-11069",
+      "q": {
+        "en": "In a school, 40% of the students are girls. 25% of the girls and 20% of the boys play football. What percentage of all the students play football?",
+        "as": "এখন বিদ্যালয়ত 40% ছাত্ৰী। ছাত্ৰীৰ 25% আৰু ছাত্ৰৰ 20% য়ে ফুটবল খেলে। মুঠ ছাত্ৰ-ছাত্ৰীৰ কিমান শতাংশই ফুটবল খেলে?"
+      },
+      "options": [
+        {
+          "en": "40%",
+          "as": "৪০%"
+        },
+        {
+          "en": "22%",
+          "as": "২২%"
+        },
+        {
+          "en": "45%",
+          "as": "৪৫%"
+        },
+        {
+          "en": "25%",
+          "as": "২৫%"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Required % = (40×25 + 60×20)/100 = 22%.",
+        "as": "প্ৰয়োজনীয় % = (40×25 + 60×20)/100 = 22%।"
+      }
+    },
+    {
+      "id": "indian-geography-11070",
+      "q": {
+        "en": "Which is the largest freshwater lake in India?",
+        "as": "ভাৰতৰ আটাইতকৈ ডাঙৰ মিঠা পানীৰ হ্ৰদ কোনটো?"
+      },
+      "options": [
+        {
+          "en": "Chilika Lake",
+          "as": "চিলিকা হ্ৰদ"
+        },
+        {
+          "en": "Loktak Lake",
+          "as": "লোকটাক হ্ৰদ"
+        },
+        {
+          "en": "Wular Lake",
+          "as": "ৱুলাৰ হ্ৰদ"
+        },
+        {
+          "en": "Sambhar Lake",
+          "as": "সাম্ভাৰ হ্ৰদ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Wular Lake in Jammu and Kashmir is India's largest freshwater lake.",
+        "as": "জম্মু-কাশ্মীৰৰ ৱুলাৰ হ্ৰদ ভাৰতৰ আটাইতকৈ ডাঙৰ মিঠা পানীৰ হ্ৰদ।"
+      }
+    },
+    {
+      "id": "mensuration-3d-11071",
+      "q": {
+        "en": "A cylindrical tank has radius 7 cm and height 10 cm. Find its capacity in litres. (Take π = 22/7; 1000 cm³ = 1 litre)",
+        "as": "এটা চুঙা আকৃতিৰ টেংকৰ ব্যাসাৰ্ধ 7 ছেমি আৰু উচ্চতা 10 ছেমি। ইয়াৰ ধাৰণক্ষমতা লিটাৰত নিৰ্ণয় কৰা। (π = 22/7; 1000 ছেমি³ = 1 লিটাৰ)"
+      },
+      "options": [
+        {
+          "en": "0.15 L",
+          "as": "০.১৫ L"
+        },
+        {
+          "en": "1540 L",
+          "as": "১৫৪০ L"
+        },
+        {
+          "en": "15.4 L",
+          "as": "১৫.৪ L"
+        },
+        {
+          "en": "1.54 L",
+          "as": "১.৫৪ L"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Volume = πr²h = (22/7) × 7² × 10 = 1540 cm³ = 1.54 litres.",
+        "as": "আয়তন = πr²h = (22/7) × 7² × 10 = 1540 ছেমি³ = 1.54 লিটাৰ।"
+      }
+    },
+    {
+      "id": "syllogism-11072",
+      "q": {
+        "en": "Statements: All roses are flowers. Some flowers are red. Conclusions: I. Some roses are red. II. All red are flowers. Which conclusion(s) follow?",
+        "as": "বিবৃতি: All roses are flowers. Some flowers are red. সিদ্ধান্ত: I. Some roses are red. II. All red are flowers. কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+      },
+      "options": [
+        {
+          "en": "Neither I nor II follows",
+          "as": "I বা II কোনোটোৱেই অনুসৰণ নকৰে"
+        },
+        {
+          "en": "Only I follows",
+          "as": "কেৱল I অনুসৰণ কৰে"
+        },
+        {
+          "en": "Both I and II follow",
+          "as": "I আৰু II দুয়োটাই অনুসৰণ কৰে"
+        },
+        {
+          "en": "Only II follows",
+          "as": "কেৱল II অনুসৰণ কৰে"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The roses may be among the flowers that are not red, and 'some flowers are red' does not make all red things flowers.",
+        "as": "The roses may be among the flowers that are not red, and 'some flowers are red' does not make all red things flowers."
+      }
+    },
+    {
+      "id": "assam-history-medieval-11073",
+      "q": {
+        "en": "Which Ahom king built the Rang Ghar at Rangpur?",
+        "as": "কোন আহোম ৰজাই ৰংপুৰত ৰংঘৰ নিৰ্মাণ কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Rudra Singha",
+          "as": "ৰুদ্ৰ সিংহ"
+        },
+        {
+          "en": "Pramatta Singha",
+          "as": "প্ৰমত্ত সিংহ"
+        },
+        {
+          "en": "Rajeswar Singha",
+          "as": "ৰাজেশ্বৰ সিংহ"
+        },
+        {
+          "en": "Siva Singha",
+          "as": "শিৱ সিংহ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Pramatta Singha built the Rang Ghar, the royal sports pavilion, in 1746.",
+        "as": "প্ৰমত্ত সিংহই ১৭৪৬ চনত ৰাজকীয় ক্ৰীড়া প্যাভিলিয়ন ৰংঘৰ নিৰ্মাণ কৰিছিল।"
+      }
+    },
+    {
+      "id": "assamese-literature-11074",
+      "q": {
+        "en": "Who composed the Assamese devotional work 'Kirtana Ghosha'?",
+        "as": "অসমীয়া ভক্তিমূলক 'কীৰ্তন ঘোষা' কোনে ৰচনা কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Harivara Vipra",
+          "as": "হৰিবৰ বিপ্ৰ"
+        },
+        {
+          "en": "Bhattadeva",
+          "as": "ভট্টদেৱ"
+        },
+        {
+          "en": "Srimanta Sankaradeva",
+          "as": "শ্ৰীমন্ত শংকৰদেৱ"
+        },
+        {
+          "en": "Madhavadeva",
+          "as": "মাধৱদেৱ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Srimanta Sankaradeva composed the Kirtana Ghosha in the sixteenth century.",
+        "as": "ষোড়শ শতিকাত শ্ৰীমন্ত শংকৰদেৱে কীৰ্তন ঘোষা ৰচনা কৰিছিল।"
+      }
+    },
+    {
+      "id": "straits-canals-seas-gulfs-11075",
+      "q": {
+        "en": "Which strait separates Sri Lanka from India?",
+        "as": "শ্ৰীলংকাক ভাৰতৰ পৰা কোন সন্ধিয়ে পৃথক কৰে?"
+      },
+      "options": [
+        {
+          "en": "Malacca Strait",
+          "as": "মালাক্কা সন্ধি"
+        },
+        {
+          "en": "Gibraltar Strait",
+          "as": "জিব্ৰাল্টাৰ সন্ধি"
+        },
+        {
+          "en": "Bering Strait",
+          "as": "বেৰিং সন্ধি"
+        },
+        {
+          "en": "Palk Strait",
+          "as": "পাল্ক সন্ধি"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Palk Strait separates Sri Lanka from India.",
+        "as": "পাল্ক সন্ধিয়ে শ্ৰীলংকাক ভাৰতৰ পৰা পৃথক কৰে।"
+      }
+    },
+    {
+      "id": "time-work-11076",
+      "q": {
+        "en": "A and B together can finish a work in 12 days, B and C in 15 days, and A and C in 20 days. In how many days can A alone finish the work?",
+        "as": "A আৰু B য়ে একেলগে 12 দিনত, B আৰু C য়ে 15 দিনত, আৰু A আৰু C য়ে 20 দিনত এটা কাম শেষ কৰে। A অকলেই কামটো কিমান দিনত শেষ কৰিব?"
+      },
+      "options": [
+        {
+          "en": "30",
+          "as": "৩০"
+        },
+        {
+          "en": "15",
+          "as": "১৫"
+        },
+        {
+          "en": "20",
+          "as": "২০"
+        },
+        {
+          "en": "12",
+          "as": "১২"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "2/A = 1/12 + 1/20 - 1/15 = 0.07, so A = 30 days.",
+        "as": "2/A = 1/12 + 1/20 - 1/15 = 0.07, গতিকে A = 30 দিন।"
+      }
+    },
+    {
+      "id": "indian-assam-economy-11077",
+      "q": {
+        "en": "Which institution formulates and implements monetary policy in India?",
+        "as": "ভাৰতত মুদ্ৰা নীতি প্ৰণয়ন আৰু ৰূপায়ণ কৰা প্ৰতিষ্ঠান কোনটো?"
+      },
+      "options": [
+        {
+          "en": "NABARD",
+          "as": "নাবাৰ্ড"
+        },
+        {
+          "en": "Reserve Bank of India",
+          "as": "ভাৰতীয় ৰিজাৰ্ভ বেংক"
+        },
+        {
+          "en": "State Bank of India",
+          "as": "ভাৰতীয় ষ্টেট বেংক"
+        },
+        {
+          "en": "SEBI",
+          "as": "ছেবি"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The Reserve Bank of India formulates and implements monetary policy.",
+        "as": "ভাৰতীয় ৰিজাৰ্ভ বেংকে মুদ্ৰা নীতি প্ৰণয়ন আৰু ৰূপায়ণ কৰে।"
+      }
+    },
+    {
+      "id": "statement-assumptions-11078",
+      "q": {
+        "en": "Statement: 'Join our coaching classes to score above 90 per cent in the ADRE examination.' Which assumptions are implicit? I. Students want to score above 90 per cent. II. Coaching classes can help improve scores.",
+        "as": "বিবৃতি: 'এডিআৰই পৰীক্ষাত ৯০ শতাংশৰ ওপৰত নম্বৰ পাবলৈ আমাৰ ক্লাছত যোগ দিয়া।' কোনটো ধাৰণা অন্তৰ্নিহিত? I. ছাত্ৰ-ছাত্ৰীয়ে ৯০ শতাংশৰ ওপৰত নম্বৰ পাব বিচাৰে। II. ক্লাছৰ পৰা নম্বৰ উন্নত হ'ব পাৰে।"
+      },
+      "options": [
+        {
+          "en": "Neither is implicit",
+          "as": "কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        },
+        {
+          "en": "Only II is implicit",
+          "as": "কেৱল II অন্তৰ্নিহিত"
+        },
+        {
+          "en": "Both I and II are implicit",
+          "as": "I আৰু II দুয়োটাই অন্তৰ্নিহিত"
+        },
+        {
+          "en": "Only I is implicit",
+          "as": "কেৱল I অন্তৰ্নিহিত"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The advertisement appeals to the desire for high marks and claims that coaching helps, so both assumptions are implicit.",
+        "as": "বিজ্ঞাপনে উচ্চ নম্বৰৰ ইচ্ছাক আকৰ্ষণ কৰে আৰু ক্লাছে সহায় কৰে বুলি দাবী কৰে, গতিকে দুয়োটা ধাৰণা অন্তৰ্নিহিত।"
+      }
+    },
+    {
+      "id": "assam-history-modern-11079",
+      "q": {
+        "en": "Who was the first woman Chief Minister of Assam?",
+        "as": "অসমৰ প্ৰথম মহিলা মুখ্যমন্ত্ৰী কোন আছিল?"
+      },
+      "options": [
+        {
+          "en": "Nandita Das",
+          "as": "নন্দিতা দাস"
+        },
+        {
+          "en": "Anowara Begum",
+          "as": "আনোৱাৰা বেগম"
+        },
+        {
+          "en": "Chandraprava Saikiani",
+          "as": "চন্দ্ৰপ্ৰভা শইকীয়ানী"
+        },
+        {
+          "en": "Syeda Anwara Taimur",
+          "as": "ছৈয়দা আনোৱাৰা তাইমুৰ"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Syeda Anwara Taimur served as Chief Minister of Assam in 1980-81.",
+        "as": "ছৈয়দা আনোৱাৰা তাইমুৰে ১৯৮০-৮১ চনত অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্যনিৰ্বাহ কৰিছিল।"
+      }
+    },
+    {
+      "id": "statistics-11080",
+      "q": {
+        "en": "Find the median of the data: 12, 15, 11, 18, 20, 14, 16.",
+        "as": "তথ্যৰ মধ্যমা নিৰ্ণয় কৰা: 12, 15, 11, 18, 20, 14, 16।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "as": "১৫"
+        },
+        {
+          "en": "11",
+          "as": "১১"
+        },
+        {
+          "en": "20",
+          "as": "২০"
+        },
+        {
+          "en": "15.14",
+          "as": "১৫.১৪"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Arranged in order: 11, 12, 14, 15, 16, 18, 20. The median is 15.",
+        "as": "ক্ৰমত সজাই লোৱা: 11, 12, 14, 15, 16, 18, 20। মধ্যমা 15।"
+      }
+    },
+    {
+      "id": "indian-history-medieval-11081",
+      "q": {
+        "en": "Who began the construction of the Qutub Minar in Delhi?",
+        "as": "দিল্লীত কুতুব মিনাৰ নিৰ্মাণ কোনে আৰম্ভ কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Alauddin Khalji",
+          "as": "আলাউদ্দিন খলজী"
+        },
+        {
+          "en": "Qutb-ud-din Aibak",
+          "as": "কুতুবউদ্দিন আইবক"
+        },
+        {
+          "en": "Firoz Shah Tughlaq",
+          "as": "ফিৰোজ শাহ তুঘলক"
+        },
+        {
+          "en": "Iltutmish",
+          "as": "ইলতুতমিছ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Qutb-ud-din Aibak began the Qutub Minar; Iltutmish completed it.",
+        "as": "কুতুবউদ্দিন আইবকে কুতুব মিনাৰ আৰম্ভ কৰিছিল; ইলতুতমিছে সম্পূৰ্ণ কৰিছিল।"
+      }
+    },
+    {
+      "id": "indian-history-modern-11082",
+      "q": {
+        "en": "Who gave the slogan 'Do or Die' during the Quit India Movement?",
+        "as": "ভাৰত ছাড়ো আন্দোলনত 'কৰা নাইবা মৰা' শ্লোগান কোনে দিছিল?"
+      },
+      "options": [
+        {
+          "en": "Sardar Patel",
+          "as": "সৰ্দাৰ পেটেল"
+        },
+        {
+          "en": "Jawaharlal Nehru",
+          "as": "জৱাহৰলাল নেহৰু"
+        },
+        {
+          "en": "Mahatma Gandhi",
+          "as": "মহাত্মা গান্ধী"
+        },
+        {
+          "en": "Subhas Chandra Bose",
+          "as": "সুভাষ চন্দ্ৰ বসু"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Mahatma Gandhi gave the 'Do or Die' slogan at the start of the Quit India Movement in 1942.",
+        "as": "১৯৪২ চনত ভাৰত ছাড়ো আন্দোলনৰ আৰম্ভণিতে মহাত্মা গান্ধীয়ে 'কৰা নাইবা মৰা' শ্লোগান দিছিল।"
+      }
+    },
+    {
+      "id": "assam-india-current-affairs-11083",
+      "q": {
+        "en": "Which Assam scheme provides financial assistance to girl students for higher education?",
+        "as": "অসমৰ কোনটো আঁচনিয়ে ছাত্ৰীক উচ্চ শিক্ষাৰ বাবে আৰ্থিক সহায় প্ৰদান কৰে?"
+      },
+      "options": [
+        {
+          "en": "Atal Amrit Abhiyan",
+          "as": "অটল অমৃত অভিযান"
+        },
+        {
+          "en": "Aponar Apon Ghar",
+          "as": "আপোনাৰ আপোন ঘৰ"
+        },
+        {
+          "en": "Orunodoi",
+          "as": "অৰুণোদই"
+        },
+        {
+          "en": "Nijut Moina",
+          "as": "নিজুত মইনা"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Nijut Moina provides financial assistance to girl students in Assam.",
+        "as": "নিজুত মইনাই অসমত ছাত্ৰীক আৰ্থিক সহায় প্ৰদান কৰে।"
+      }
+    },
+    {
+      "id": "international-border-lines-world-11084",
+      "q": {
+        "en": "Which country shares the longest international border with India?",
+        "as": "ভাৰতৰ সৈতে আটাইতকৈ দীঘল আন্তঃৰাষ্ট্ৰীয় সীমা কোন দেশৰ?"
+      },
+      "options": [
+        {
+          "en": "Bangladesh",
+          "as": "বাংলাদেশ"
+        },
+        {
+          "en": "China",
+          "as": "চীন"
+        },
+        {
+          "en": "Pakistan",
+          "as": "পাকিস্তান"
+        },
+        {
+          "en": "Nepal",
+          "as": "নেপাল"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Bangladesh shares the longest border with India, about 4,096 km.",
+        "as": "বাংলাদেশৰ সৈতে ভাৰতৰ আটাইতকৈ দীঘল সীমা, প্ৰায় ৪,০৯৬ কিমি।"
+      }
+    },
+    {
+      "id": "parts-of-speech-11085",
+      "q": {
+        "en": "In the sentence 'She sings beautifully', the word 'beautifully' is which part of speech?",
+        "as": "'She sings beautifully' বাক্যটোত 'beautifully' শব্দটো কোন পদ?"
+      },
+      "options": [
+        {
+          "en": "Verb",
+          "as": "ক্ৰিয়া"
+        },
+        {
+          "en": "Adverb",
+          "as": "ক্ৰিয়া বিশেষণ"
+        },
+        {
+          "en": "Noun",
+          "as": "বিশেষ্য"
+        },
+        {
+          "en": "Adjective",
+          "as": "বিশেষণ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "'Beautifully' modifies the verb 'sings', so it is an adverb.",
+        "as": "'Beautifully' য়ে 'sings' ক্ৰিয়াক বিশেষিত কৰে, গতিকে ই ক্ৰিয়া বিশেষণ।"
+      }
+    },
+    {
+      "id": "mathematical-operations-11086",
+      "q": {
+        "en": "If + means ×, × means −, − means ÷, ÷ means +, then what is the value of 8 + 4 − 2 × 6 ÷ 3?",
+        "as": "যদি + means ×, × means −, − means ÷, ÷ means +, তেন্তে 8 + 4 − 2 × 6 ÷ 3 ৰ মান কিমান?"
+      },
+      "options": [
+        {
+          "en": "18",
+          "as": "১৮"
+        },
+        {
+          "en": "15",
+          "as": "১৫"
+        },
+        {
+          "en": "13",
+          "as": "১৩"
+        },
+        {
+          "en": "10",
+          "as": "১০"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "After substitution the expression becomes 8×4÷2−6+3 = 13.",
+        "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো 8×4÷2−6+3 = 13 হয়।"
+      }
+    },
+    {
+      "id": "clock-calendar-11087",
+      "q": {
+        "en": "Find the smaller angle between the hour hand and the minute hand at 3:40.",
+        "as": "3:40 বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ সৰু কোণটো নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "100°",
+          "as": "100°"
+        },
+        {
+          "en": "140°",
+          "as": "140°"
+        },
+        {
+          "en": "230°",
+          "as": "230°"
+        },
+        {
+          "en": "130°",
+          "as": "130°"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Angle = |30H - 5.5M| = |30×3 - 5.5×40| = 130°.",
+        "as": "কোণ = |30H - 5.5M| = |30×3 - 5.5×40| = 130°।"
+      }
+    },
+    {
+      "id": "indian-assam-economy-11088",
+      "q": {
+        "en": "Which scheme guarantees 100 days of wage employment to rural households?",
+        "as": "কোন আঁচনিয়ে গ্ৰামীণ পৰিয়ালক ১০০ দিনৰ মজুৰি নিয়োগৰ নিশ্চয়তা দিয়ে?"
+      },
+      "options": [
+        {
+          "en": "MGNREGA",
+          "as": "মহাত্মা গান্ধী ৰাষ্ট্ৰীয় গ্ৰামীণ নিয়োগ নিশ্চয়তা আইন"
+        },
+        {
+          "en": "PMAY",
+          "as": "পিএমএৱাই"
+        },
+        {
+          "en": "Ayushman Bharat",
+          "as": "আয়ুষ্মান ভাৰত"
+        },
+        {
+          "en": "PM-KISAN",
+          "as": "পিএম-কিষাণ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "MGNREGA guarantees at least 100 days of wage employment to rural households.",
+        "as": "মহাত্মা গান্ধী ৰাষ্ট্ৰীয় গ্ৰামীণ নিয়োগ নিশ্চয়তা আইনে গ্ৰামীণ পৰিয়ালক কমেও ১০০ দিনৰ মজুৰি নিয়োগৰ নিশ্চয়তা দিয়ে।"
+      }
+    },
+    {
+      "id": "india-rivers-mountains-states-11089",
+      "q": {
+        "en": "Nathu La pass connects Sikkim with which region?",
+        "as": "নাথু লা গিৰিপথে চিকিমক কোন অঞ্চলৰ সৈতে সংযোগ কৰে?"
+      },
+      "options": [
+        {
+          "en": "Myanmar",
+          "as": "ম্যানমাৰ"
+        },
+        {
+          "en": "Tibet",
+          "as": "তিব্বত"
+        },
+        {
+          "en": "Nepal",
+          "as": "নেপাল"
+        },
+        {
+          "en": "Bhutan",
+          "as": "ভূটান"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Nathu La connects Sikkim with the Tibet Autonomous Region of China.",
+        "as": "নাথু লা লে চিকিমক চীনৰ তিব্বত স্বায়ত্তশাসিত অঞ্চলৰ সৈতে সংযোগ কৰে।"
+      }
+    },
+    {
+      "id": "panchayati-raj-11090",
+      "q": {
+        "en": "Panchayati Raj institutions were given constitutional status by which Amendment?",
+        "as": "কোন সংশোধনীয়ে পঞ্চায়তী ৰাজ প্ৰতিষ্ঠানক সাংবিধানিক মৰ্যাদা দিছিল?"
+      },
+      "options": [
+        {
+          "en": "44th Amendment",
+          "as": "৪৪ সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "42nd Amendment",
+          "as": "৪২ সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "73rd Amendment",
+          "as": "৭৩ সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "74th Amendment",
+          "as": "৭৪ সংখ্যক সংশোধনী"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The 73rd Amendment Act, 1992, gave constitutional status to Panchayati Raj institutions.",
+        "as": "১৯৯২ চনৰ ৭৩ সংখ্যক সংশোধনী আইনে পঞ্চায়তী ৰাজ প্ৰতিষ্ঠানক সাংবিধানিক মৰ্যাদা দিছিল।"
+      }
+    },
+    {
+      "id": "constitution-preamble-rights-11091",
+      "q": {
+        "en": "Which Article of the Indian Constitution guarantees the right to constitutional remedies?",
+        "as": "ভাৰতীয় সংবিধানৰ কোন অনুচ্ছেদে সাংবিধানিক প্ৰতিকাৰৰ অধিকাৰ নিশ্চিত কৰে?"
+      },
+      "options": [
+        {
+          "en": "Article 19",
+          "as": "অনুচ্ছেদ ১৯"
+        },
+        {
+          "en": "Article 14",
+          "as": "অনুচ্ছেদ ১৪"
+        },
+        {
+          "en": "Article 21",
+          "as": "অনুচ্ছেদ ২১"
+        },
+        {
+          "en": "Article 32",
+          "as": "অনুচ্ছেদ ৩২"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Article 32 allows a citizen to move the Supreme Court for the enforcement of Fundamental Rights.",
+        "as": "অনুচ্ছেদ ৩২ এ নাগৰিকক মৌলিক অধিকাৰ বলবৎ কৰিবলৈ উচ্চতম ন্যায়ালয়ত আবেদন কৰাৰ সুযোগ দিয়ে।"
+      }
+    },
+    {
+      "id": "percentage-11092",
+      "q": {
+        "en": "A number is first increased by 20% and then the increased number is decreased by 20%. What is the net percentage change?",
+        "as": "এটা সংখ্যা প্ৰথমে 20% বৃদ্ধি কৰা হয় আৰু তাৰ পিছত বৃদ্ধি পোৱা সংখ্যাটো 20% হ্ৰাস কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+      },
+      "options": [
+        {
+          "en": "-4%",
+          "as": "-৪%"
+        },
+        {
+          "en": "-20%",
+          "as": "-২০%"
+        },
+        {
+          "en": "20%",
+          "as": "২০%"
+        },
+        {
+          "en": "0%",
+          "as": "০%"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Net change = (1 + 20/100)(1 - 20/100) - 1 = -0.04 = -4%.",
+        "as": "মুঠ পৰিৱৰ্তন = (1 + 20/100)(1 - 20/100) - 1 = -0.04 = -4%।"
+      }
+    },
+    {
+      "id": "president-pm-governor-cm-11093",
+      "q": {
+        "en": "Which Article provides for a Council of Ministers headed by the Prime Minister to aid and advise the President?",
+        "as": "কোন অনুচ্ছেদে ৰাষ্ট্ৰপতিপদৰ সহায় আৰু পৰামৰ্শৰ বাবে প্ৰধানমন্ত্ৰীৰ নেতৃত্বত মন্ত্ৰীপৰিষদৰ ব্যৱস্থা কৰে?"
+      },
+      "options": [
+        {
+          "en": "Article 78",
+          "as": "অনুচ্ছেদ ৭৮"
+        },
+        {
+          "en": "Article 74",
+          "as": "অনুচ্ছেদ ৭৪"
+        },
+        {
+          "en": "Article 52",
+          "as": "অনুচ্ছেদ ৫২"
+        },
+        {
+          "en": "Article 75",
+          "as": "অনুচ্ছেদ ৭৫"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Article 74 provides for a Council of Ministers with the Prime Minister at the head.",
+        "as": "অনুচ্ছেদ ৭৪ এ প্ৰধানমন্ত্ৰীৰ নেতৃত্বত মন্ত্ৰীপৰিষদৰ ব্যৱস্থা কৰে।"
+      }
+    },
+    {
+      "id": "time-speed-distance-11094",
+      "q": {
+        "en": "A train 120 m long is running at 54 km/h. How long will it take to cross a platform 180 m long?",
+        "as": "120 মি দীঘল এখন ৰে'ল 54 কিমি/ঘণ্টা বেগেৰে গৈ আছে। 180 মি দীঘল প্লেটফৰ্ম এটা পাৰ হ'বলৈ কিমান সময় লাগিব?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "as": "৮ s"
+        },
+        {
+          "en": "40 s",
+          "as": "৪০ s"
+        },
+        {
+          "en": "20 s",
+          "as": "২০ s"
+        },
+        {
+          "en": "12 s",
+          "as": "১২ s"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Speed = 54 × 5/18 m/s. Time = (120 + 180) / speed = 20 s.",
+        "as": "বেগ = 54 × 5/18 মি/ছেকেণ্ড। সময় = (120 + 180) / বেগ = 20 ছেকেণ্ড।"
+      }
+    },
+    {
+      "id": "clock-calendar-11095",
+      "q": {
+        "en": "If 1 January 2024 is a Monday, what day of the week is 1 January 2025?",
+        "as": "যদি 1 January 2024 is a Monday, তেন্তে 1 January 2025 কি বাৰ হ'ব?"
+      },
+      "options": [
+        {
+          "en": "Thursday",
+          "as": "বৃহস্পতিবাৰ"
+        },
+        {
+          "en": "Friday",
+          "as": "শুক্ৰবাৰ"
+        },
+        {
+          "en": "Tuesday",
+          "as": "মঙ্গলবাৰ"
+        },
+        {
+          "en": "Wednesday",
+          "as": "বুধবাৰ"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The year has 366 days (leap year) / 365 days; the day shifts by 2. Hence 1 January 2025 is Wednesday.",
+        "as": "বছৰটোত 366 দিন (অধিবৰ্ষ) / 365 দিন; বাৰ 2 দিন আগবাঢ়ে। সেয়ে 1 January 2025 বুধবাৰ।"
+      }
+    },
+    {
+      "id": "assam-india-current-affairs-11096",
+      "q": {
+        "en": "The G20 Sustainable Finance Working Group meeting in 2023 was held in which Assamese city?",
+        "as": "২০২৩ চনৰ জি-২০ বহনক্ষম বিত্তীয় কৰ্মগোটৰ বৈঠক অসমৰ কোন নগৰত অনুষ্ঠিত হৈছিল?"
+      },
+      "options": [
+        {
+          "en": "Guwahati",
+          "as": "গুৱাহাটী"
+        },
+        {
+          "en": "Tezpur",
+          "as": "তেজপুৰ"
+        },
+        {
+          "en": "Jorhat",
+          "as": "যোৰহাট"
+        },
+        {
+          "en": "Silchar",
+          "as": "শিলচৰ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The G20 Sustainable Finance Working Group meeting was held in Guwahati in 2023.",
+        "as": "২০২৩ চনত গুৱাহাটীত জি-২০ বহনক্ষম বিত্তীয় কৰ্মগোটৰ বৈঠক অনুষ্ঠিত হৈছিল।"
+      }
+    },
+    {
+      "id": "assam-history-ancient-11097",
+      "q": {
+        "en": "The Nidhanpur copper-plate inscription was issued by which Kamarupa king?",
+        "as": "নিধানপুৰ তাম্ৰপত্ৰ শাসন কোন কামৰূপ ৰজাই জাৰি কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Susthivarman",
+          "as": "সুস্থিতবৰ্মন"
+        },
+        {
+          "en": "Bhaskaravarman",
+          "as": "ভাস্কৰবৰ্মন"
+        },
+        {
+          "en": "Mahendravarman",
+          "as": "মহেন্দ্ৰবৰ্মন"
+        },
+        {
+          "en": "Pushyavarman",
+          "as": "পুষ্যভৰ্মন"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The Nidhanpur copper-plate grant was issued by Bhaskaravarman.",
+        "as": "নিধানপুৰ তাম্ৰপত্ৰ দান ভাস্কৰবৰ্মনে জাৰি কৰিছিল।"
+      }
+    },
+    {
+      "id": "assam-history-medieval-11098",
+      "q": {
+        "en": "The Treaty of Yandabo in 1826 ended which war?",
+        "as": "১৮২৬ চনৰ ইয়াণ্ডাবু সন্ধিয়ে কোন যুদ্ধৰ সমাপ্তি ঘটাইছিল?"
+      },
+      "options": [
+        {
+          "en": "Battle of Plassey",
+          "as": "পলাশীৰ যুদ্ধ"
+        },
+        {
+          "en": "Third Anglo-Maratha War",
+          "as": "তৃতীয় ইংৰাজ-মাৰাঠা যুদ্ধ"
+        },
+        {
+          "en": "First Anglo-Burmese War",
+          "as": "প্ৰথম ইংৰাজ-বাৰ্মা যুদ্ধ"
+        },
+        {
+          "en": "Anglo-Sikh War",
+          "as": "ইংৰাজ-শিখ যুদ্ধ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Treaty of Yandabo ended the First Anglo-Burmese War and ceded Assam to the British.",
+        "as": "ইয়াণ্ডাবু সন্ধিয়ে প্ৰথম ইংৰাজ-বাৰ্মা যুদ্ধৰ সমাপ্তি ঘটাই অসম ব্ৰিটিছৰ হাতত এৰি দিছিল।"
+      }
+    },
+    {
+      "id": "awards-honours-11099",
+      "q": {
+        "en": "The Dadasaheb Phalke Award is given in which field?",
+        "as": "দাদাচাহেব ফাল্কে বঁটা কোন ক্ষেত্ৰত প্ৰদান কৰা হয়?"
+      },
+      "options": [
+        {
+          "en": "Literature",
+          "as": "সাহিত্য"
+        },
+        {
+          "en": "Sports",
+          "as": "ক্ৰীড়া"
+        },
+        {
+          "en": "Science",
+          "as": "বিজ্ঞান"
+        },
+        {
+          "en": "Cinema",
+          "as": "চলচ্চিত্ৰ"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Dadasaheb Phalke Award is the highest honour in Indian cinema.",
+        "as": "দাদাচাহেব ফাল্কে বঁটা ভাৰতীয় চলচ্চিত্ৰৰ সৰ্বোচ্চ সন্মান।"
+      }
+    },
+    {
+      "id": "voice-change-11100",
+      "q": {
+        "en": "Change into passive voice: 'They are building a new bridge.'",
+        "as": "নিষ্ক্ৰিয় ৰূপত লিখা: 'They are building a new bridge.'"
+      },
+      "options": [
+        {
+          "en": "A new bridge is being built by them.",
+          "as": "তেওঁলোকে এটা নতুন দলং নিৰ্মাণ কৰি আছে।"
+        },
+        {
+          "en": "A new bridge has been built by them.",
+          "as": "তেওঁলোকে এটা নতুন দলং নিৰ্মাণ কৰিছে।"
+        },
+        {
+          "en": "A new bridge is built by them.",
+          "as": "তেওঁলোকে এটা নতুন দলং নিৰ্মাণ কৰে।"
+        },
+        {
+          "en": "A new bridge was being built by them.",
+          "as": "তেওঁলোকে এটা নতুন দলং নিৰ্মাণ কৰি আছিল।"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Present continuous passive is 'is/are being + past participle'.",
+        "as": "বৰ্তমান কালৰ চলিত নিষ্ক্ৰিয় ৰূপ 'is/are being + past participle'।"
+      }
+    },
+    {
+      "id": "lcm-hcf-11101",
+      "q": {
+        "en": "The LCM of two numbers is 180 and their HCF is 6. If one number is 36, find the other number.",
+        "as": "দুটা সংখ্যাৰ ল.সা.গু. 180 আৰু গ.সা.গু. 6। এটা সংখ্যা 36 হ'লে আনটো সংখ্যা নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "as": "৬"
+        },
+        {
+          "en": "30",
+          "as": "৩০"
+        },
+        {
+          "en": "180",
+          "as": "১৮০"
+        },
+        {
+          "en": "5",
+          "as": "৫"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Other number = LCM × HCF / first number = 180 × 6 / 36 = 30.",
+        "as": "আনটো সংখ্যা = ল.সা.গু. × গ.সা.গু. / প্ৰথম সংখ্যা = 180 × 6 / 36 = 30।"
+      }
+    },
+    {
+      "id": "venn-diagrams-11102",
+      "q": {
+        "en": "In a group of 60 people, 35 like tea, 30 like coffee and 15 like both. How many like neither tea nor coffee?",
+        "as": "60 জনীয়া এটা দলত 35 জনে চাহ ভাল পায়, 30 জনে কফি ভাল পায় আৰু 15 জনে দুয়োটা ভাল পায়। কিমানজনে চাহ বা কফি কোনোটোৱেই ভাল নাপায়?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "as": "১৬"
+        },
+        {
+          "en": "25",
+          "as": "২৫"
+        },
+        {
+          "en": "10",
+          "as": "১০"
+        },
+        {
+          "en": "30",
+          "as": "৩০"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "At least one = 35 + 30 - 15 = 50. Neither = 60 - 50 = 10.",
+        "as": "অন্তত এটাটো = 35 + 30 - 15 = 50। কোনোটোৱেই নহয় = 60 - 50 = 10।"
+      }
+    },
+    {
+      "id": "assam-national-parks-11103",
+      "q": {
+        "en": "Which is the smallest national park of Assam by area?",
+        "as": "কালিৰ হিচাপত অসমৰ আটাইতকৈ সৰু ৰাষ্ট্ৰীয় উদ্যান কোনখন?"
+      },
+      "options": [
+        {
+          "en": "Manas",
+          "as": "মানস"
+        },
+        {
+          "en": "Dibru-Saikhowa",
+          "as": "ডিব্ৰু-শৈখোৱা"
+        },
+        {
+          "en": "Nameri",
+          "as": "নামেৰী"
+        },
+        {
+          "en": "Orang",
+          "as": "ওৰাং"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Orang National Park, with an area of about 78.8 sq km, is the smallest national park of Assam.",
+        "as": "প্ৰায় ৭৮.৮ বৰ্গ কিমি কালিৰ ওৰাং ৰাষ্ট্ৰীয় উদ্যান অসমৰ আটাইতকৈ সৰু ৰাষ্ট্ৰীয় উদ্যান।"
+      }
+    },
+    {
+      "id": "ranking-order-11104",
+      "q": {
+        "en": "In a class, Rina ranks 7th from the top and 12th from the bottom. How many students are there in the class?",
+        "as": "এখন শ্ৰেণীত ৰীনাৰ স্থান ওপৰৰ পৰা 7 আৰু তলৰ পৰা 12। শ্ৰেণীত মুঠ কিমান ছাত্ৰ-ছাত্ৰী আছে?"
+      },
+      "options": [
+        {
+          "en": "18",
+          "as": "১৮"
+        },
+        {
+          "en": "16",
+          "as": "১৬"
+        },
+        {
+          "en": "21",
+          "as": "২১"
+        },
+        {
+          "en": "20",
+          "as": "২০"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Total = rank from top + rank from bottom - 1 = 7 + 12 - 1 = 18.",
+        "as": "মুঠ = ওপৰৰ পৰা স্থান + তলৰ পৰা স্থান - 1 = 7 + 12 - 1 = 18।"
+      }
+    },
+    {
+      "id": "assam-natural-resources-11105",
+      "q": {
+        "en": "Crude oil is extracted at Naharkatiya and Moran in which Assam district?",
+        "as": "অসমৰ কোন জিলাত নাহৰকটীয়া আৰু মৰাণত অশোধিত তেল উত্তোলন কৰা হয়?"
+      },
+      "options": [
+        {
+          "en": "Barpeta",
+          "as": "বৰপেটা"
+        },
+        {
+          "en": "Dibrugarh",
+          "as": "ডিব্ৰুগড়"
+        },
+        {
+          "en": "Cachar",
+          "as": "কাছাৰ"
+        },
+        {
+          "en": "Nagaon",
+          "as": "নগাঁও"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The Naharkatiya and Moran oil fields lie in the Dibrugarh district.",
+        "as": "নাহৰকটীয়া আৰু মৰাণ তেল ক্ষেত্ৰ ডিব্ৰুগড় জিলাত অৱস্থিত।"
+      }
+    },
+    {
+      "id": "constitution-preamble-rights-11106",
+      "q": {
+        "en": "Which Article abolishes untouchability in India?",
+        "as": "ভাৰতত অস্পৃশ্যতা বিলুপ্ত কৰা অনুচ্ছেদ কোনটো?"
+      },
+      "options": [
+        {
+          "en": "Article 23",
+          "as": "অনুচ্ছেদ ২৩"
+        },
+        {
+          "en": "Article 25",
+          "as": "অনুচ্ছেদ ২৫"
+        },
+        {
+          "en": "Article 17",
+          "as": "অনুচ্ছেদ ১৭"
+        },
+        {
+          "en": "Article 15",
+          "as": "অনুচ্ছেদ ১৫"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Article 17 abolishes untouchability and forbids its practice in any form.",
+        "as": "অনুচ্ছেদ ১৭ এ অস্পৃশ্যতা বিলুপ্ত কৰে আৰু যিকোনো ৰূপত ইয়াৰ পালন নিষিদ্ধ কৰে।"
+      }
+    },
+    {
+      "id": "indian-geography-11107",
+      "q": {
+        "en": "Which Indian state has the longest coastline?",
+        "as": "ভাৰতৰ কোন ৰাজ্যৰ উপকূলৰেখা আটাইতকৈ দীঘল?"
+      },
+      "options": [
+        {
+          "en": "Tamil Nadu",
+          "as": "তামিলনাডু"
+        },
+        {
+          "en": "Andhra Pradesh",
+          "as": "অন্ধ্ৰ প্ৰদেশ"
+        },
+        {
+          "en": "Maharashtra",
+          "as": "মহাৰাষ্ট্ৰ"
+        },
+        {
+          "en": "Gujarat",
+          "as": "গুজৰাট"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Gujarat has the longest coastline among Indian states, about 1,600 km.",
+        "as": "ভাৰতীয় ৰাজ্যবোৰৰ ভিতৰত গুজৰাটৰ উপকূলৰেখা আটাইতকৈ দীঘল, প্ৰায় ১,৬০০ কিমি।"
+      }
+    },
+    {
+      "id": "algebra-11108",
+      "q": {
+        "en": "If x + 1/x = 5, find the value of x² + 1/x².",
+        "as": "যদি x + 1/x = 5, তেন্তে x² + 1/x² ৰ মান নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "as": "২৩"
+        },
+        {
+          "en": "25",
+          "as": "২৫"
+        },
+        {
+          "en": "24",
+          "as": "২৪"
+        },
+        {
+          "en": "27",
+          "as": "২৭"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "x² + 1/x² = (x + 1/x)² - 2 = 5² - 2 = 23.",
+        "as": "x² + 1/x² = (x + 1/x)² - 2 = 5² - 2 = 23।"
+      }
+    },
+    {
+      "id": "mixture-and-alligation-11109",
+      "q": {
+        "en": "A vessel contains 40 litres of pure milk. 4 litres are removed and replaced by water. This process is repeated 2 times in all. How much milk is left in the vessel?",
+        "as": "এটা পাত্ৰত 40 লিটাৰ খাটি গাখীৰ আছে। 4 লিটাৰ উলিয়াই পানীৰে সলনি কৰা হয়। এই প্ৰক্ৰিয়া মুঠ 2 বাৰ পুনৰাবৃত্তি কৰা হয়। পাত্ৰত কিমান গাখীৰ থাকিব?"
+      },
+      "options": [
+        {
+          "en": "36 L",
+          "as": "৩৬ L"
+        },
+        {
+          "en": "32.4 L",
+          "as": "৩২.৪ L"
+        },
+        {
+          "en": "0.4 L",
+          "as": "০.৪ L"
+        },
+        {
+          "en": "32 L",
+          "as": "৩২ L"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Milk left = 40(1 - 4/40)^2 = 32.4 L.",
+        "as": "বাকী থকা গাখীৰ = 40(1 - 4/40)^2 = 32.4 লিটাৰ।"
+      }
+    },
+    {
+      "id": "complex-puzzles-11110",
+      "q": {
+        "en": "Five people A, B, C, D and E live on different floors of a building, numbered 1 to 5 from bottom to top. B lives on floor 2. D lives immediately above B. E lives on the top floor. A lives above C. Who lives on floor 1?",
+        "as": "এটা অট্টালিকাৰ ১ৰ পৰা ৫ লৈকে বিভিন্ন মহলাত A, B, C, D আৰু E বাস কৰে। B য়ে দ্বিতীয় মহলাত বাস কৰে। D য়ে B ৰ ঠিক ওপৰৰ মহলাত বাস কৰে। E য়ে আটাইতকৈ ওপৰৰ মহলাত বাস কৰে। A য়ে C ৰ ওপৰত বাস কৰে। প্ৰথম মহলাত কোন বাস কৰে?"
+      },
+      "options": [
+        {
+          "en": "B",
+          "as": "B"
+        },
+        {
+          "en": "D",
+          "as": "D"
+        },
+        {
+          "en": "C",
+          "as": "C"
+        },
+        {
+          "en": "A",
+          "as": "A"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "B is on 2, D on 3 and E on 5. A must be on 4 and C on 1 for A to be above C.",
+        "as": "B দ্বিতীয়, D তৃতীয় আৰু E পঞ্চম মহলাত। A চতুৰ্থত আৰু C প্ৰথমত থাকিলেহে A C ৰ ওপৰত হয়।"
+      }
+    },
+    {
+      "id": "india-rivers-mountains-states-11111",
+      "q": {
+        "en": "Which is the highest peak of the Western Ghats?",
+        "as": "পশ্চিম ঘাটৰ আটাইতকৈ ওখ শৃংগ কোনটো?"
+      },
+      "options": [
+        {
+          "en": "Doddabetta",
+          "as": "দোদাবেট্টা"
+        },
+        {
+          "en": "Kalsubai",
+          "as": "কলছুবাই"
+        },
+        {
+          "en": "Mahendragiri",
+          "as": "মহেন্দ্ৰগিৰি"
+        },
+        {
+          "en": "Anamudi",
+          "as": "আনামুদি"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Anamudi in Kerala, at 2,695 m, is the highest peak of the Western Ghats.",
+        "as": "কেৰালাৰ আনামুদি (২,৬৯৫ মি) পশ্চিম ঘাটৰ আটাইতকৈ ওখ শৃংগ।"
+      }
+    },
+    {
+      "id": "alpha-numeric-series-11112",
+      "q": {
+        "en": "Find the next term: 2A, 6C, 12E, 20G, ?",
+        "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: 2A, 6C, 12E, 20G, ?"
+      },
+      "options": [
+        {
+          "en": "30I",
+          "as": "30I"
+        },
+        {
+          "en": "29I",
+          "as": "২৯I"
+        },
+        {
+          "en": "32I",
+          "as": "৩২I"
+        },
+        {
+          "en": "30J",
+          "as": "30J"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Rule: numbers are n(n+1): 1·2, 2·3, 3·4, 4·5, 5·6; letters advance by two.",
+        "as": "নিয়ম: numbers are n(n+1): 1·2, 2·3, 3·4, 4·5, 5·6; letters advance by two।"
+      }
+    },
+    {
+      "id": "indian-history-medieval-11113",
+      "q": {
+        "en": "Who founded the Slave dynasty of the Delhi Sultanate?",
+        "as": "দিল্লী চুলতানতৰ দাস ৰাজবংশৰ প্ৰতিষ্ঠাতা কোন?"
+      },
+      "options": [
+        {
+          "en": "Razia Sultan",
+          "as": "ৰজিয়া চুলতান"
+        },
+        {
+          "en": "Qutb-ud-din Aibak",
+          "as": "কুতুবউদ্দিন আইবক"
+        },
+        {
+          "en": "Iltutmish",
+          "as": "ইলতুতমিছ"
+        },
+        {
+          "en": "Balban",
+          "as": "বলবন"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Qutb-ud-din Aibak founded the Slave dynasty in 1206.",
+        "as": "কুতুবউদ্দিন আইবকে ১২০৬ চনত দাস ৰাজবংশ প্ৰতিষ্ঠা কৰিছিল।"
+      }
+    },
+    {
+      "id": "assam-national-parks-11114",
+      "q": {
+        "en": "Which national park of Assam was declared a Biosphere Reserve in 1989?",
+        "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যানক ১৯৮৯ চনত জীৱমণ্ডল সংৰক্ষিত অঞ্চল ঘোষণা কৰা হয়?"
+      },
+      "options": [
+        {
+          "en": "Kaziranga",
+          "as": "কাজিৰঙা"
+        },
+        {
+          "en": "Nameri",
+          "as": "নামেৰী"
+        },
+        {
+          "en": "Manas",
+          "as": "মানস"
+        },
+        {
+          "en": "Orang",
+          "as": "ওৰাং"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Manas National Park was declared a Biosphere Reserve in 1989.",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যানক ১৯৮৯ চনত জীৱমণ্ডল সংৰক্ষিত অঞ্চল ঘোষণা কৰা হয়।"
+      }
+    },
+    {
+      "id": "assam-india-current-affairs-11115",
+      "q": {
+        "en": "Which site of Assam was inscribed as a UNESCO World Heritage Site in 2023?",
+        "as": "অসমৰ কোনটো স্থান ২০২৩ চনত ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে তালিকাভুক্ত হয়?"
+      },
+      "options": [
+        {
+          "en": "Kamakhya Temple",
+          "as": "কামাখ্যা মন্দিৰ"
+        },
+        {
+          "en": "Rang Ghar",
+          "as": "ৰংঘৰ"
+        },
+        {
+          "en": "Sualkuchi",
+          "as": "শুৱালকুছি"
+        },
+        {
+          "en": "Charaideo Maidam",
+          "as": "চৰাইদেউ মৈদাম"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Moidams of Charaideo, the burial mounds of the Ahom kings, were inscribed in 2023.",
+        "as": "২০২৩ চনত অসমৰ চৰাইদেউৰ মৈদাম, অৰ্থাৎ আহোম ৰজাসকলৰ সমাধি টিলা, তালিকাভুক্ত হয়।"
+      }
+    },
+    {
+      "id": "president-pm-governor-cm-11116",
+      "q": {
+        "en": "Who administers the oath of office to the President of India?",
+        "as": "ভাৰতৰ ৰাষ্ট্ৰপতিপ্ৰদান কৰা শপত কোনে গ্ৰহণ কৰায়?"
+      },
+      "options": [
+        {
+          "en": "Chief Justice of India",
+          "as": "ভাৰতৰ মুখ্য ন্যায়াধীশ"
+        },
+        {
+          "en": "Vice-President",
+          "as": "উপ-ৰাষ্ট্ৰপতি"
+        },
+        {
+          "en": "Speaker of Lok Sabha",
+          "as": "লোকসভাৰ অধ্যক্ষ"
+        },
+        {
+          "en": "Prime Minister",
+          "as": "প্ৰধানমন্ত্ৰী"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The Chief Justice of India administers the oath to the President.",
+        "as": "ভাৰতৰ মুখ্য ন্যায়াধীশে ৰাষ্ট্ৰপতিপ্ৰদান কৰা শপত গ্ৰহণ কৰায়।"
+      }
+    },
+    {
+      "id": "indian-history-modern-11117",
+      "q": {
+        "en": "Who founded the Indian National Congress in 1885?",
+        "as": "১৮৮৫ চনত ভাৰতীয় জাতীয় কংগ্ৰেছৰ প্ৰতিষ্ঠাতা কোন?"
+      },
+      "options": [
+        {
+          "en": "W. C. Bonnerjee",
+          "as": "ডব্লিউ চি বেনাৰ্জী"
+        },
+        {
+          "en": "A. O. Hume",
+          "as": "এ অ’ হিউম"
+        },
+        {
+          "en": "Dadabhai Naoroji",
+          "as": "দাদাভাই নৌৰজী"
+        },
+        {
+          "en": "Gopal Krishna Gokhale",
+          "as": "গোপাল কৃষ্ণ গোখলে"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "A. O. Hume founded the Indian National Congress in 1885.",
+        "as": "এ অ’ হিউমে ১৮৮৫ চনত ভাৰতীয় জাতীয় কংগ্ৰেছ প্ৰতিষ্ঠা কৰিছিল।"
+      }
+    },
+    {
+      "id": "assamese-literature-11118",
+      "q": {
+        "en": "Who is the author of 'Burhi Aair Sadhu', a famous collection of Assamese folk tales?",
+        "as": "অসমীয়া লোককথাৰ বিখ্যাত সংকলন 'বুঢ়ী আইৰ সাধু' ৰ লেখক কোন?"
+      },
+      "options": [
+        {
+          "en": "Hemchandra Barua",
+          "as": "হেমচন্দ্ৰ বৰুৱা"
+        },
+        {
+          "en": "Rajanikanta Bordoloi",
+          "as": "ৰজনীকান্ত বৰদলৈ"
+        },
+        {
+          "en": "Lakshminath Bezbaroa",
+          "as": "লক্ষ্মীনাথ বেজবৰুৱা"
+        },
+        {
+          "en": "Padmanath Gohain Baruah",
+          "as": "পদ্মনাথ গোহাঞি বৰুৱা"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Lakshminath Bezbaroa published Burhi Aair Sadhu in 1911.",
+        "as": "লক্ষ্মীনাথ বেজবৰুৱাই ১৯১১ চনত বুঢ়ী আইৰ সাধু প্ৰকাশ কৰিছিল।"
+      }
+    },
+    {
+      "id": "trigonometry-11119",
+      "q": {
+        "en": "From a point on the ground, the angle of elevation of the top of a tower is 45°. If the point is 30√3 m from the foot of the tower, find the height of the tower.",
+        "as": "ভূমিৰ এটা বিন্দুৰ পৰা এটা টাৱাৰৰ শিখৰৰ উন্নতি কোণ 45°। বিন্দুটো টাৱাৰৰ পাদদেশৰ পৰা 30√3 মি দূৰত হ'লে টাৱাৰৰ উচ্চতা নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "30 m",
+          "as": "৩০ m"
+        },
+        {
+          "en": "90 m",
+          "as": "৯০ m"
+        },
+        {
+          "en": "30/√3 m",
+          "as": "৩০/√৩ m"
+        },
+        {
+          "en": "30√3 m",
+          "as": "৩০√৩ m"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "tan 45° = height / distance = 1, so height = distance = 30√3 m.",
+        "as": "tan 45° = উচ্চতা / দূৰত্ব = 1, গতিকে উচ্চতা = দূৰত্ব = 30√3 মি।"
+      }
+    },
+    {
+      "id": "problems-on-ages-11120",
+      "q": {
+        "en": "A father is 2 times as old as his son. 10 years ago he was 3 times as old as the son. Find the son's present age.",
+        "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ 2 গুণ। 10 বছৰ আগতে তেওঁ পুত্ৰৰ 3 গুণ আছিল। পুত্ৰৰ বৰ্তমান বয়স নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "20 years",
+          "as": "২০ years"
+        },
+        {
+          "en": "30 years",
+          "as": "৩০ years"
+        },
+        {
+          "en": "10 years",
+          "as": "১০ years"
+        },
+        {
+          "en": "40 years",
+          "as": "৪০ years"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Let the son be s. 2s - 10 = 3(s - 10) ⇒ s = 20 years.",
+        "as": "পুত্ৰৰ বয়স s ধৰা হওক। 2s - 10 = 3(s - 10) ⇒ s = 20 বছৰ।"
+      }
+    },
+    {
+      "id": "number-alphabet-series-11121",
+      "q": {
+        "en": "Find the next letter in the series: A, D, H, M, S, ?",
+        "as": "শৃংখলাৰ পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: A, D, H, M, S, ?"
+      },
+      "options": [
+        {
+          "en": "B",
+          "as": "B"
+        },
+        {
+          "en": "Z",
+          "as": "Z"
+        },
+        {
+          "en": "Y",
+          "as": "Y"
+        },
+        {
+          "en": "A",
+          "as": "A"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The gaps between consecutive letters are +3, +4, +5, +6; the next gap is +7.",
+        "as": "ক্ৰমিক আখৰবোৰৰ মাজৰ ব্যৱধান +3, +4, +5, +6; পৰৱৰ্তী ব্যৱধান +7।"
+      }
+    },
+    {
+      "id": "indian-history-medieval-11122",
+      "q": {
+        "en": "The Battle of Talikota in 1565 was fought between Vijayanagara and which coalition?",
+        "as": "১৫৬৫ চনৰ তালিকোটাৰ যুদ্ধ বিজয়নগৰ আৰু কোন মিত্ৰজোঁটৰ মাজত হৈছিল?"
+      },
+      "options": [
+        {
+          "en": "Mughal Empire",
+          "as": "মোগল সাম্ৰাজ্য"
+        },
+        {
+          "en": "Maratha Empire",
+          "as": "মাৰাঠা সাম্ৰাজ্য"
+        },
+        {
+          "en": "Deccan Sultanates",
+          "as": "দাক্ষিণাত্য চুলতানত"
+        },
+        {
+          "en": "Chola Empire",
+          "as": "চোল সাম্ৰাজ্য"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Vijayanagara was defeated by the combined forces of the Deccan Sultanates at Talikota.",
+        "as": "তালিকোটাত দাক্ষিণাত্য চুলতানতৰ যুটীয়া বাহিনীয়ে বিজয়নগৰক পৰাজিত কৰিছিল।"
+      }
+    },
+    {
+      "id": "panchayati-raj-11123",
+      "q": {
+        "en": "Which body conducts elections to Panchayati Raj institutions?",
+        "as": "পঞ্চায়তী ৰাজ প্ৰতিষ্ঠানৰ নিৰ্বাচন কোন সংস্থাই পৰিচালনা কৰে?"
+      },
+      "options": [
+        {
+          "en": "State Finance Commission",
+          "as": "ৰাজ্য বিত্ত আয়োগ"
+        },
+        {
+          "en": "Election Commission of India",
+          "as": "ভাৰতৰ নিৰ্বাচন আয়োগ"
+        },
+        {
+          "en": "District Council",
+          "as": "জিলা পৰিষদ"
+        },
+        {
+          "en": "State Election Commission",
+          "as": "ৰাজ্য নিৰ্বাচন আয়োগ"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "State Election Commissions conduct panchayat and municipal elections.",
+        "as": "ৰাজ্য নিৰ্বাচন আয়োগে পঞ্চায়ত আৰু পৌৰসভাৰ নিৰ্বাচন পৰিচালনা কৰে।"
+      }
+    },
+    {
+      "id": "constitution-preamble-rights-11124",
+      "q": {
+        "en": "Which Constitutional Amendment added the words 'socialist', 'secular' and 'integrity' to the Preamble?",
+        "as": "কোন সংবিধান সংশোধনীয়ে প্ৰস্তাৱনাত 'সমাজবাদী', 'ধৰ্মনিৰপেক্ষ' আৰু 'অখণ্ডতা' শব্দ যোগ কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "42nd Amendment",
+          "as": "৪২ সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "73rd Amendment",
+          "as": "৭৩ সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "44th Amendment",
+          "as": "৪৪ সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "52nd Amendment",
+          "as": "৫২ সংখ্যক সংশোধনী"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The 42nd Amendment Act, 1976, added these words to the Preamble.",
+        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনী আইনে প্ৰস্তাৱনাত এই শব্দবোৰ যোগ কৰিছিল।"
+      }
+    },
+    {
+      "id": "indian-assam-economy-11125",
+      "q": {
+        "en": "GDP stands for which of the following?",
+        "as": "জিডিপিৰ সম্পূৰ্ণ ৰূপ কোনটো?"
+      },
+      "options": [
+        {
+          "en": "General Domestic Price",
+          "as": "সাধাৰণ ঘৰুৱা মূল্য"
+        },
+        {
+          "en": "Gross Domestic Product",
+          "as": "মুঠ ঘৰুৱা উৎপাদন"
+        },
+        {
+          "en": "Gross District Product",
+          "as": "মুঠ জিলা উৎপাদন"
+        },
+        {
+          "en": "Gross Development Product",
+          "as": "মুঠ উন্নয়ন উৎপাদন"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "GDP means Gross Domestic Product, the total value of goods and services produced within a country.",
+        "as": "জিডিপি অৰ্থাৎ মুঠ ঘৰুৱা উৎপাদন, এখন দেশৰ ভিতৰত উৎপাদিত সামগ্ৰী আৰু সেৱাৰ মুঠ মূল্য।"
+      }
+    },
+    {
+      "id": "assamese-literature-11126",
+      "q": {
+        "en": "Who wrote the first Assamese novel, 'Bhanumati'?",
+        "as": "প্ৰথম অসমীয়া উপন্যাস 'ভানুমতী' কোনে লিখিছিল?"
+      },
+      "options": [
+        {
+          "en": "Lakshminath Bezbaroa",
+          "as": "লক্ষ্মীনাথ বেজবৰুৱা"
+        },
+        {
+          "en": "Rajanikanta Bordoloi",
+          "as": "ৰজনীকান্ত বৰদলৈ"
+        },
+        {
+          "en": "Padmanath Gohain Baruah",
+          "as": "পদ্মনাথ গোহাঞি বৰুৱা"
+        },
+        {
+          "en": "Syed Abdul Malik",
+          "as": "ছৈয়দ আব্দুল মালিক"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Padmanath Gohain Baruah wrote Bhanumati, the first Assamese novel, in 1890.",
+        "as": "পদ্মনাথ গোহাঞি বৰুৱাই ১৮৯০ চনত প্ৰথম অসমীয়া উপন্যাস ভানুমতী লিখিছিল।"
+      }
+    },
+    {
+      "id": "word-formation-dictionary-11127",
+      "q": {
+        "en": "Which of the following words can be formed using the letters of the word 'EDUCATION'?",
+        "as": "'EDUCATION' শব্দৰ আখৰবোৰ ব্যৱহাৰ কৰি তলৰ কোনটো শব্দ গঠন কৰিব পাৰি?"
+      },
+      "options": [
+        {
+          "en": "NATIVE",
+          "as": "NATIVE"
+        },
+        {
+          "en": "COTTON",
+          "as": "COTTON"
+        },
+        {
+          "en": "MOTION",
+          "as": "MOTION"
+        },
+        {
+          "en": "CAUTION",
+          "as": "CAUTION"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "CAUTION can be spelt from E-D-U-C-A-T-I-O-N; MOTION needs M, NATIVE needs V, COTTON needs two T.",
+        "as": "CAUTION can be spelt from E-D-U-C-A-T-I-O-N; MOTION needs M, NATIVE needs V, COTTON needs two T."
+      }
+    },
+    {
+      "id": "indian-assam-economy-11128",
+      "q": {
+        "en": "Which is the principal cash crop of Assam?",
+        "as": "অসমৰ প্ৰধান নগদ শস্য কোনটো?"
+      },
+      "options": [
+        {
+          "en": "Tea",
+          "as": "চাহ"
+        },
+        {
+          "en": "Wheat",
+          "as": "গম"
+        },
+        {
+          "en": "Cotton",
+          "as": "কপাহ"
+        },
+        {
+          "en": "Sugarcane",
+          "as": "কুঁহিয়াৰ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Tea is the principal cash crop and a major export of Assam.",
+        "as": "চাহ অসমৰ প্ৰধান নগদ শস্য আৰু এটা প্ৰধান ৰপ্তানি সামগ্ৰী।"
+      }
+    },
+    {
+      "id": "analogy-11129",
+      "q": {
+        "en": "Doctor : Hospital :: Teacher : ?",
+        "as": "Doctor : Hospital :: Teacher : ?"
+      },
+      "options": [
+        {
+          "en": "Court",
+          "as": "Court"
+        },
+        {
+          "en": "School",
+          "as": "School"
+        },
+        {
+          "en": "Factory",
+          "as": "Factory"
+        },
+        {
+          "en": "Library",
+          "as": "Library"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "A doctor works in a hospital; a teacher works in a school.",
+        "as": "A doctor works in a hospital; a teacher works in a school."
+      }
+    },
+    {
+      "id": "panchayati-raj-11130",
+      "q": {
+        "en": "What is the normal term of a Panchayat?",
+        "as": "পঞ্চায়তৰ স্বাভাৱিক কাৰ্যকাল কিমান?"
+      },
+      "options": [
+        {
+          "en": "3 years",
+          "as": "৩ বছৰ"
+        },
+        {
+          "en": "6 years",
+          "as": "৬ বছৰ"
+        },
+        {
+          "en": "5 years",
+          "as": "৫ বছৰ"
+        },
+        {
+          "en": "4 years",
+          "as": "৪ বছৰ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "A Panchayat has a term of five years from the date of its first meeting.",
+        "as": "প্ৰথম বৈঠকৰ তাৰিখৰ পৰা পঞ্চায়তৰ কাৰ্যকাল পাঁচ বছৰ।"
+      }
+    },
+    {
+      "id": "geometry-11131",
+      "q": {
+        "en": "The angles of a triangle are in the ratio 2:3:4. Find the largest angle.",
+        "as": "এটা ত্ৰিভুজৰ কোণবোৰৰ অনুপাত 2:3:4। আটাইতকৈ ডাঙৰ কোণটো নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "40°",
+          "as": "৪০°"
+        },
+        {
+          "en": "60°",
+          "as": "৬০°"
+        },
+        {
+          "en": "90°",
+          "as": "৯০°"
+        },
+        {
+          "en": "80°",
+          "as": "৮০°"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Largest angle = 180° × 4/(2+3+4) = 80°.",
+        "as": "আটাইতকৈ ডাঙৰ কোণ = 180° × 4/(2+3+4) = 80°।"
+      }
+    },
+    {
+      "id": "one-word-substitution-11132",
+      "q": {
+        "en": "One who speaks many languages is called a ___.",
+        "as": "বহু ভাষা কোৱা ব্যক্তিক কি কোৱা হয়?"
+      },
+      "options": [
+        {
+          "en": "polyglot",
+          "as": "বহুভাষী"
+        },
+        {
+          "en": "linguist",
+          "as": "ভাষাবিদ"
+        },
+        {
+          "en": "translator",
+          "as": "অনুবাদক"
+        },
+        {
+          "en": "bilingual",
+          "as": "দ্বিভাষী"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "A polyglot is a person who knows and uses several languages.",
+        "as": "বহুভাষীয়ে কেইবাটাও ভাষা জানে আৰু ব্যৱহাৰ কৰে।"
+      }
+    },
+    {
+      "id": "assam-folk-culture-11133",
+      "q": {
+        "en": "Which dance form of Assam was recognised as a classical dance by the Sangeet Natak Akademi in 2000?",
+        "as": "অসমৰ কোনটো নৃত্য শৈলীক ২০০০ চনত সংগীত নাটক একাডেমীয়ে শাস্ত্ৰীয় নৃত্য হিচাপে স্বীকৃতি দিছিল?"
+      },
+      "options": [
+        {
+          "en": "Bihu",
+          "as": "বিহু"
+        },
+        {
+          "en": "Sattriya",
+          "as": "সত্ৰীয়া"
+        },
+        {
+          "en": "Bagurumba",
+          "as": "বাগৰুম্বা"
+        },
+        {
+          "en": "Jhumur",
+          "as": "ঝুমুৰ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Sattriya was recognised as a classical dance form in 2000.",
+        "as": "সত্ৰীয়া নৃত্যক ২০০০ চনত শাস্ত্ৰীয় নৃত্য শৈলী হিচাপে স্বীকৃতি দিয়া হৈছিল।"
+      }
+    },
+    {
+      "id": "constitution-preamble-rights-11134",
+      "q": {
+        "en": "Which writ is issued to release a person from unlawful detention?",
+        "as": "অবৈধ আটকৰ পৰা ব্যক্তিক মুকলি কৰিবলৈ কোন ৰিট জাৰি কৰা হয়?"
+      },
+      "options": [
+        {
+          "en": "Mandamus",
+          "as": "মেণ্ডামাছ"
+        },
+        {
+          "en": "Certiorari",
+          "as": "ছাৰ্টিঅ’ৰাৰি"
+        },
+        {
+          "en": "Habeas Corpus",
+          "as": "হেবিয়াছ কৰ্পাছ"
+        },
+        {
+          "en": "Quo Warranto",
+          "as": "কো ৱাৰেণ্টো"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Habeas Corpus commands the detaining authority to produce the detained person before the court.",
+        "as": "হেবিয়াছ কৰ্পাছে আটককাৰী কৰ্তৃপক্ষক আটকাধীন ব্যক্তিক ন্যায়ালয়ৰ সন্মুখত উপস্থাপন কৰিবলৈ নিৰ্দেশ দিয়ে।"
+      }
+    },
+    {
+      "id": "assam-history-medieval-11135",
+      "q": {
+        "en": "Who founded the Ahom kingdom in Assam in 1228?",
+        "as": "১২২৮ চনত অসমত আহোম ৰাজ্যৰ প্ৰতিষ্ঠাতা কোন?"
+      },
+      "options": [
+        {
+          "en": "Gadadhar Singha",
+          "as": "গদাধৰ সিংহ"
+        },
+        {
+          "en": "Sukhrungphaa",
+          "as": "চুখ্ৰুংফা"
+        },
+        {
+          "en": "Suhungmung",
+          "as": "চুহুংমুং"
+        },
+        {
+          "en": "Sukapha",
+          "as": "চুকাফা"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Sukapha founded the Ahom kingdom in 1228 after entering the Brahmaputra valley.",
+        "as": "ব্ৰহ্মপুত্ৰ উপত্যকাত প্ৰৱেশ কৰি ১২২৮ চনত চুকাফাই আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+      }
+    },
+    {
+      "id": "oceans-currents-trenches-rivers-lakes-11136",
+      "q": {
+        "en": "Which is the deepest oceanic trench on Earth?",
+        "as": "পৃথিৱীৰ আটাইতকৈ গভীৰ মহাসাগৰীয় খাদ কোনটো?"
+      },
+      "options": [
+        {
+          "en": "Mariana Trench",
+          "as": "মাৰিয়ানা খাদ"
+        },
+        {
+          "en": "Java Trench",
+          "as": "জাভা খাদ"
+        },
+        {
+          "en": "Tonga Trench",
+          "as": "টোংগা খাদ"
+        },
+        {
+          "en": "Puerto Rico Trench",
+          "as": "পুৱেৰ্টো ৰিকো খাদ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The Mariana Trench in the western Pacific is the deepest oceanic trench.",
+        "as": "পশ্চিম প্ৰশান্ত মহাসাগৰৰ মাৰিয়ানা খাদ আটাইতকৈ গভীৰ মহাসাগৰীয় খাদ।"
+      }
+    },
+    {
+      "id": "mixture-and-alligation-11137",
+      "q": {
+        "en": "60 litres of a mixture contain milk and water in the ratio 2:1. How much water must be added so that the ratio becomes 1:1?",
+        "as": "60 লিটাৰ মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত 2:1। অনুপাত 1:1 কৰিবলৈ কিমান পানী যোগ কৰিব লাগিব?"
+      },
+      "options": [
+        {
+          "en": "60",
+          "as": "৬০"
+        },
+        {
+          "en": "20",
+          "as": "২০"
+        },
+        {
+          "en": "40",
+          "as": "৪০"
+        },
+        {
+          "en": "30",
+          "as": "৩০"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Milk = 40 L, water = 20 L. To make them equal, add 40 - 20 = 20 L water.",
+        "as": "গাখীৰ = 40 লিটাৰ, পানী = 20 লিটাৰ। সমান কৰিবলৈ 40 - 20 = 20 লিটাৰ পানী যোগ কৰিব লাগিব।"
+      }
+    },
+    {
+      "id": "important-days-dates-11138",
+      "q": {
+        "en": "World Environment Day is observed on which date?",
+        "as": "বিশ্ব পৰিৱেশ দিৱস কোন তাৰিখে পালন কৰা হয়?"
+      },
+      "options": [
+        {
+          "en": "21 March",
+          "as": "২১ মাৰ্চ"
+        },
+        {
+          "en": "22 April",
+          "as": "২২ এপ্ৰিল"
+        },
+        {
+          "en": "5 June",
+          "as": "৫ জুন"
+        },
+        {
+          "en": "16 September",
+          "as": "১৬ ছেপ্তেম্বৰ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "World Environment Day is observed every year on 5 June.",
+        "as": "প্ৰতি বছৰে ৫ জুনত বিশ্ব পৰিৱেশ দিৱস পালন কৰা হয়।"
+      }
+    },
+    {
+      "id": "articles-determiners-11139",
+      "q": {
+        "en": "He is ___ honest man.",
+        "as": "তেওঁ ___ সৎ মানুহ।"
+      },
+      "options": [
+        {
+          "en": "the",
+          "as": "the (নিৰ্দিষ্ট)"
+        },
+        {
+          "en": "no article",
+          "as": "কোনো article নহয়"
+        },
+        {
+          "en": "a",
+          "as": "a (এজন/এটা)"
+        },
+        {
+          "en": "an",
+          "as": "an (এজন/এটা)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "'Honest' begins with a vowel sound, so 'an' is used.",
+        "as": "'Honest' স্বৰধ্বনিৰে আৰম্ভ হয়, গতিকে 'an' ব্যৱহাৰ হয়।"
+      }
+    },
+    {
+      "id": "government-schemes-11140",
+      "q": {
+        "en": "Pradhan Mantri Kisan Samman Nidhi gives direct income support to which group?",
+        "as": "প্ৰধানমন্ত্ৰী কিষাণ সম্মান নিধিয়ে কোন গোটক প্ৰত্যক্ষ আয় সহায় দিয়ে?"
+      },
+      "options": [
+        {
+          "en": "Small and marginal farmers",
+          "as": "ক্ষুদ্ৰ আৰু প্ৰান্তীয় কৃষক"
+        },
+        {
+          "en": "Weavers",
+          "as": "তাঁতী"
+        },
+        {
+          "en": "Fishermen",
+          "as": "মাছমৰীয়া"
+        },
+        {
+          "en": "Government employees",
+          "as": "চৰকাৰী কৰ্মচাৰী"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "PM-KISAN gives direct income support to small and marginal farmers.",
+        "as": "পিএম-কিষাণে ক্ষুদ্ৰ আৰু প্ৰান্তীয় কৃষকক প্ৰত্যক্ষ আয় সহায় দিয়ে।"
+      }
+    },
+    {
+      "id": "assam-history-medieval-11141",
+      "q": {
+        "en": "The Battle of Saraighat in 1671 was fought between the Ahoms and which Mughal commander?",
+        "as": "১৬৭১ চনৰ শৰাইঘাটৰ যুদ্ধ আহোম আৰু কোন মোগল সেনাপতিৰ মাজত হৈছিল?"
+      },
+      "options": [
+        {
+          "en": "Sayyid Firoz Khan",
+          "as": "ছৈয়দ ফিৰোজ খান"
+        },
+        {
+          "en": "Ram Singh",
+          "as": "ৰাম সিংহ"
+        },
+        {
+          "en": "Mir Jumla",
+          "as": "মিৰ জুমলা"
+        },
+        {
+          "en": "Aurangzeb",
+          "as": "আওৰাংজেব"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Lachit Borphukan led the Ahom forces against Mughal commander Ram Singh at Saraighat.",
+        "as": "লাচিত বৰফুকনে শৰাইঘাটত মোগল সেনাপতি ৰাম সিংহৰ বিৰুদ্ধে আহোম বাহিনীৰ নেতৃত্ব দিছিল।"
+      }
+    },
+    {
+      "id": "average-11142",
+      "q": {
+        "en": "A batsman has an average of 42 runs after 10 innings. He scores 78 runs in his next innings. What is his new average?",
+        "as": "এজন বেটছমেনে 10 ইনিংছৰ পিছত 42 ৰানৰ গড় ৰাখিছে। তেওঁ পৰৱৰ্তী ইনিংছত 78 ৰান কৰে। তেওঁৰ নতুন গড় কিমান?"
+      },
+      "options": [
+        {
+          "en": "120",
+          "as": "১২০"
+        },
+        {
+          "en": "49.8",
+          "as": "৪৯.৮"
+        },
+        {
+          "en": "45.27",
+          "as": "৪৫.২৭"
+        },
+        {
+          "en": "7.09",
+          "as": "৭.০৯"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "New average = (10×42 + 78)/(10+1) = 45.27.",
+        "as": "নতুন গড় = (10×42 + 78)/(10+1) = 45.27।"
+      }
+    },
+    {
+      "id": "government-schemes-11143",
+      "q": {
+        "en": "Orunodoi, a flagship scheme of Assam, mainly provides what?",
+        "as": "অসমৰ আগশাৰীৰ আঁচনি অৰুণোদইয়ে মূলতঃ কি প্ৰদান কৰে?"
+      },
+      "options": [
+        {
+          "en": "Housing loans",
+          "as": "গৃহ ঋণ"
+        },
+        {
+          "en": "Free laptops to students",
+          "as": "ছাত্ৰ-ছাত্ৰীক বিনামূলীয়া লেপটপ"
+        },
+        {
+          "en": "Crop insurance",
+          "as": "শস্য বীমা"
+        },
+        {
+          "en": "Monthly financial assistance to women",
+          "as": "মহিলাক মাহিলী আৰ্থিক সহায়"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Orunodoi gives monthly financial assistance to eligible women of Assam.",
+        "as": "অৰুণোদইয়ে অসমৰ যোগ্য মহিলাক মাহিলী আৰ্থিক সহায় দিয়ে।"
+      }
+    },
+    {
+      "id": "partnership-11144",
+      "q": {
+        "en": "A invests ₹12000 for 12 months and B invests ₹18000 for 8 months. If the total profit is ₹24000, find B's share.",
+        "as": "A য়ে 12 মাহৰ বাবে ₹12000 আৰু B য়ে 8 মাহৰ বাবে ₹18000 বিনিয়োগ কৰে। মুঠ লাভ ₹24000 হ'লে B ৰ অংশ নিৰ্ণয় কৰা।"
+      },
+      "options": [
+        {
+          "en": "₹12000",
+          "as": "₹১২০০০"
+        },
+        {
+          "en": "₹13200",
+          "as": "₹১৩২০০"
+        },
+        {
+          "en": "₹10800",
+          "as": "₹১০৮০০"
+        },
+        {
+          "en": "₹24000",
+          "as": "₹২৪০০০"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Ratio = 12000×12 : 18000×8 = 144000:144000. B's share = 24000 × 144000/288000 = ₹12000.",
+        "as": "অনুপাত = 12000×12 : 18000×8 = 144000:144000. B ৰ অংশ = 24000 × 144000/288000 = ₹12000।"
+      }
+    },
+    {
+      "id": "fill-in-the-blanks-11145",
+      "q": {
+        "en": "The jury ___ divided in their opinions.",
+        "as": "জুৰীটো তেওঁলোকৰ মতামতত বিভক্ত আছিল।"
+      },
+      "options": [
+        {
+          "en": "has",
+          "as": "হৈছে (has)"
+        },
+        {
+          "en": "were",
+          "as": "আছিল (were)"
+        },
+        {
+          "en": "was",
+          "as": "আছিল (was)"
+        },
+        {
+          "en": "is",
+          "as": "আছে (is)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "When the members of a collective noun act individually, a plural verb is used; 'their' signals this.",
+        "as": "যেতিয়া সমষ্টিবাচক বিশেষ্যৰ সদস্যসকলে পৃথকভাৱে কাম কৰে, বহুবচন ক্ৰিয়া ব্যৱহাৰ হয়; 'their' য়ে ইয়াক সূচায়।"
+      }
+    },
+    {
+      "id": "grasslands-agricultural-belts-world-11146",
+      "q": {
+        "en": "The Pampas grassland is located in which country?",
+        "as": "পাম্পাছ ঘাঁহনিখন কোন দেশত অৱস্থিত?"
+      },
+      "options": [
+        {
+          "en": "South Africa",
+          "as": "দক্ষিণ আফ্ৰিকা"
+        },
+        {
+          "en": "Australia",
+          "as": "অষ্ট্ৰেলিয়া"
+        },
+        {
+          "en": "Argentina",
+          "as": "আৰ্জেণ্টিনা"
+        },
+        {
+          "en": "Russia",
+          "as": "ৰাছিয়া"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Pampas is a fertile grassland in Argentina.",
+        "as": "পাম্পাছ আৰ্জেণ্টিনাৰ এটা উৰ্বৰ ঘাঁহনি।"
+      }
+    },
+    {
+      "id": "subject-verb-agreement-11147",
+      "q": {
+        "en": "Neither the teacher nor the students ___ present in the class.",
+        "as": "শিক্ষক বা ছাত্ৰ-ছাত্ৰী কোনেও শ্ৰেণীত উপস্থিত নাছিল।"
+      },
+      "options": [
+        {
+          "en": "is",
+          "as": "আছে (is)"
+        },
+        {
+          "en": "was",
+          "as": "আছিল (was)"
+        },
+        {
+          "en": "has",
+          "as": "হৈছে (has)"
+        },
+        {
+          "en": "were",
+          "as": "আছিল (were)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "With 'neither...nor', the verb agrees with the nearer subject, 'students', so 'were' is correct.",
+        "as": "'neither...nor' ৰ ক্ষেত্ৰত ক্ৰিয়া নিকটৱৰ্তী কৰ্তা 'students' ৰ সৈতে মিলে, গতিকে 'were' শুদ্ধ।"
+      }
+    },
+    {
+      "id": "assam-history-modern-11148",
+      "q": {
+        "en": "Who was the first Chief Minister of Assam after independence?",
+        "as": "স্বাধীনতাৰ পিছত অসমৰ প্ৰথম মুখ্যমন্ত্ৰী কোন আছিল?"
+      },
+      "options": [
+        {
+          "en": "Gopinath Bordoloi",
+          "as": "গোপীনাথ বৰদলৈ"
+        },
+        {
+          "en": "Bishnu Ram Medhi",
+          "as": "বিষ্ণুৰাম মেধি"
+        },
+        {
+          "en": "Bimala Prasad Chaliha",
+          "as": "বিমলা প্ৰসাদ চলিহা"
+        },
+        {
+          "en": "Sarat Chandra Sinha",
+          "as": "সৰৎ চন্দ্ৰ সিংহ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Gopinath Bordoloi was the first Chief Minister of Assam after independence.",
+        "as": "স্বাধীনতাৰ পিছত গোপীনাথ বৰদলৈ অসমৰ প্ৰথম মুখ্যমন্ত্ৰী আছিল।"
+      }
+    },
+    {
+      "id": "indian-history-ancient-11149",
+      "q": {
+        "en": "The Harappan site of Lothal is located in which present-day state?",
+        "as": "হৰপ্পা সভ্যতাৰ লোথাল স্থান বৰ্তমান কোন ৰাজ্যত অৱস্থিত?"
+      },
+      "options": [
+        {
+          "en": "Rajasthan",
+          "as": "ৰাজস্থান"
+        },
+        {
+          "en": "Gujarat",
+          "as": "গুজৰাট"
+        },
+        {
+          "en": "Punjab",
+          "as": "পঞ্জাব"
+        },
+        {
+          "en": "Haryana",
+          "as": "হাৰিয়ানা"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Lothal, a Harappan dockyard site, is in Gujarat.",
+        "as": "লোথাল, হৰপ্পা সভ্যতাৰ বন্দৰ স্থান, গুজৰাটত অৱস্থিত।"
+      }
+    }
+  ]
+}
