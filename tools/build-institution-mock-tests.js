@@ -343,10 +343,10 @@ a { color: inherit; }
 .set .tier {
   display: inline-block; margin-left: 5px; vertical-align: middle;
   font-size: 9px; font-weight: 800; letter-spacing: .5px; text-transform: uppercase;
-  color: #b91c1c; background: #fef2f2; border: 1px solid #fecaca;
+  color: #047857; background: #ecfdf5; border: 1px solid #a7f3d0;
   padding: 1px 5px; border-radius: 999px;
 }
-[data-theme="dark"] .set .tier { color: #fca5a5; background: #3f1d1d; border-color: #7f1d1d; }
+[data-theme="dark"] .set .tier { color: #6ee7b7; background: #052e22; border-color: #065f46; }
 .set .sub { display: block; font-size: 11.5px; color: var(--muted); margin-top: 3px; font-variant-numeric: tabular-nums; }
 .set .sub b { color: var(--ink-soft); font-weight: 800; }
 .set .go {
@@ -1185,7 +1185,7 @@ function pickerPage() {
       const b = set.blueprint || {};
       const count = (set.questions || []).length;
       const nm = set.title || `Full Paper Set ${n}`;
-      const tier = set.tier === "advanced" ? ' <span class="tier">Hard</span>' : "";
+      const tier = set.tier === "advanced" ? ' <span class="tier">New</span>' : "";
       cards.push(`<a class="set" href="/institution/mock-test/${exam.id}/set-${n}.html">
         <span class="ic">${ICON_PAPER}</span>
         <span>
