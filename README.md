@@ -31,6 +31,23 @@ npm run build:mock-tests
 `build:pdfs` needs a Chromium binary. Set `CHROME_PATH`, or install
 `/usr/bin/chromium`. Pass `--check` to report drift without writing.
 
+## Plan gate
+
+`institution/config.json` also carries the commercial state of the account:
+
+```json
+"plan": { "status": "expired", "expiresOn": "", "supportEmail": "support@axomexam.in" }
+```
+
+`institution/auth.js` checks it on every guarded page. When the plan is closed
+(`status` of `expired`, `inactive` or `suspended`, or `expiresOn` in the past) a
+teacher who signs in sees a single full-screen notice — plan expired, write to
+the support address — with one button, Sign out. The library behind it is hidden
+and cannot be reached; the notice cannot be dismissed.
+
+To renew, set `status` back to `active` (or move `expiresOn` forward) and reload.
+No rebuild is needed: the file is fetched at runtime.
+
 ## Notes
 
 - Pages are `noindex` — this is a partner portal, not public content.
